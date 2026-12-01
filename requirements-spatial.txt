@@ -1,0 +1,5 @@
+-r requirements.txt
+# gpuRIR also needs a CUDA toolkit, a compatible C++ compiler and CMake.
+# Install explicitly: python -m pip install -r requirements-spatial.txt
+scipy==1.15.3
+gpuRIR @ git+https://github.com/DavidDiazGuerra/gpuRIR.git@06da27dd2621d0598bc63f5b279b96e96c501eb8

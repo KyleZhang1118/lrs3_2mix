@@ -1,0 +1,54 @@
+mode: mc_static
+
+# Paths are configurable; relative paths are resolved beside this file.
+# Replace /PATHto with your dataset and output locations before running.
+input:
+  root: /PATHto/LRS3
+  lists: ../lists
+output:
+  # Use separate output directories for min and max; change this path with length.
+  root: /PATHto/lrs3_2mix/mc_static_min
+
+mixing:
+  # min: use Nmin; max: keep full dry sources, zero-pad to Nmax, and render Nmax.
+  # Both calibrate SIR on the first Nmin rendered samples. Peaks use output length.
+  length: min
+
+# Spatial sampling only. Existing source pairs, SIR and overall gain stay fixed.
+spatial:
+  seed: 42
+  room:
+    dimensions:
+      min: [4.0, 4.0, 2.5]
+      max: [10.0, 10.0, 4.0]
+    rt60: {min: 0.2, max: 0.6}
+    boundary_margin: 0.3
+  array:
+    # Local coordinates in metres; row order is WAV channel order.
+    mic_positions:
+      - [0.02285, 0.02285, 0.0]
+      - [-0.02285, 0.02285, 0.0]
+      - [-0.02285, -0.02285, 0.0]
+      - [0.02285, -0.02285, 0.0]
+    height: {min: 0.5, max: 1.5}
+    rotation_deg: {min: 0.0, max: 360.0}
+  sources:
+    horizontal_distance: {min: 0.3, max: 2.5}
+    height: {min: 0.6, max: 1.9}
+
+rir:
+  early_window_ms: 50.0
+
+outputs:
+  early_source: true
+  early_mixture: false
+  reverb_source: false
+  reverb_mixture: true
+
+# EXECUTION ONLY: each render worker holds a CUDA context and its own RIRs.
+# Start with one worker. Select the GPU externally with CUDA_VISIBLE_DEVICES.
+run:
+  workers: 1
+  # Replace train with train_large for the large training set:
+  # splits: [train_large, val, test]
+  splits: [train, val, test]

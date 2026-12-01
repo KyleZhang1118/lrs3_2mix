@@ -1,0 +1,35 @@
+mode: mono
+
+# Paths may be changed for your machine or overridden on the command line.
+# Relative paths are resolved from this configuration file's directory.
+# Replace /PATHto with your dataset and output locations before running.
+input:
+  root: /PATHto/LRS3
+  lists: ../lists
+output:
+  # Use separate output directories for min and max; change this path with length.
+  root: /PATHto/lrs3_2mix/mono_min
+
+# FIXED DATASET PROTOCOL: do not change these values for this dataset.
+# The script validates them against the protocol and the fixed pair lists.
+# 16 kHz, PCM16 and +/-5 dB min-window SIR are fixed in code/lists.
+mixing:
+  # min: truncate both sources to the shorter length.
+  # max: keep both full sources and zero-pad the shorter source at the end.
+  # Each version controls the peak over its own output window.
+  length: min
+  peak_limit: 0.95
+  overall_gain:
+    min_db: -6.0
+    max_db: 0.0
+    seed: 42
+
+# EXECUTION ONLY: workers is the number of generation/check processes.
+# splits selects the subsets to generate/check/summarize.
+# Both may be changed; --workers and --splits override the config.
+run:
+  workers: 8
+  # Replace train with train_large for the large training set:
+  # splits: [train_large, val, test]
+  # train is an exact prefix of train_large; validation/test are the same.
+  splits: [train, val, test]
