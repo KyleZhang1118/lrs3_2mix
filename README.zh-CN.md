@@ -17,7 +17,7 @@
 ```
 
 原始素材由使用者自行合法获取；素材与衍生音频的授权范围见 [DATA_LICENSE.md](DATA_LICENSE.md)。
-使用 Python 3.10，在仓库根目录安装依赖：
+先激活 Python 3.10 环境，再在仓库根目录安装依赖：
 
 ```bash
 pip install -r requirements.txt
@@ -43,7 +43,7 @@ pip install -r requirements-spatial.txt
 | 选项 | 默认值 | 可选设置 |
 |---|---|---|
 | `mixing.length` | `min` | `max` 保留长 source，短干声尾部补零；使用独立输出目录，例如 `mono_max` 或 `mc_static_max` |
-| `run.splits` | `[train, val, test]` | large 版使用 `[train_large, val, test]` |
+| `run.splits` | `[train, val, test]` | 较大训练集使用 `[train_large, val, test]` |
 | `run.workers` | 单通道 8，多通道 1 | 并行进程数，多通道每个渲染进程使用独立 CUDA context |
 
 ### 3. 执行生成
@@ -60,11 +60,10 @@ bash generate.sh --config conf/mono.yaml
 bash generate.sh --config conf/mc_static.yaml
 ```
 
-脚本会生成配置中选择的全部集合；多通道会自动采样并保存房间和声源位置，再渲染音频。
-不需要逐个执行 Python 脚本，也不需要提前单独采样空间场景。
+脚本生成配置中选择的集合；多通道流程先采样并保存房间和声源位置，再渲染音频。
 多通道可在命令前设置 `CUDA_VISIBLE_DEVICES` 选择 GPU。
 
-集合和并行度也可以在命令行覆盖。例如，生成单通道 large 版：
+集合和并行度也可以在命令行覆盖。例如，生成单通道 train_large 集合：
 
 ```bash
 bash generate.sh --config conf/mono.yaml --splits train_large val test --workers 8
@@ -102,15 +101,39 @@ bash generate.sh --config conf/mono.yaml --resume
 
 `train` 是 `train_large` 的精确前缀，共有配对的参数一致。
 `train_large`、`val`、`test` 的 source 和身份目录互不重叠，各集合内部不重复使用 source。
-`train` 每个身份目录包含 28 条语句，训练 source 的原始长度至少为 4 秒。
-身份由 LRS3 视频目录 ID 表示，未进行跨目录声纹去重；val/test 为本数据集定义的划分。
+train 和 train_large 每个身份目录限制为 20–45 条 source。train 尽量均衡：
+4 个目录各 27 条、992 个各 28 条、4 个各 29 条。训练 source 的原始长度仍至少为 4 秒。
+身份以 LRS3 视频目录 ID 为代理，数据集按目录划分；val/test 为本数据集定义的集合。
 
 仓库中的固定清单共同定义数据集：
 
 - `lists/sources.csv`：source ID、speaker ID、原始采样点数、采样率和相对 WAV 路径。
 - `lists/{train,train_large,val,test}.csv`：mix ID、文件名、两路 source ID、共同 min 长度、SIR 和整体增益。
 
-生成程序直接读取清单，不重新采样配对。文件名中的 SIR 保留四位小数，生成使用 CSV 中的六位小数参数。
+生成程序基于 CSV 清单中的配对、长度、SIR 和整体增益参数完成混合。
+文件名中的 SIR 保留四位小数，生成使用 CSV 中的六位小数参数。
+
+## Source 筛选与文本标注
+
+Source 选自 LRS3 pretrain。完整的筛选与配对规则、各集合统计及 CSV 校验值记录在
+[`lists/selection_protocol.json`](lists/selection_protocol.json)。
+
+整理数据时，我们观察到部分 LRS3 原始文本的词级时间标注不准确，数据集沿用原始标注。
+部分片段以观众掌声或笑声开头。为减少这类较长的非语言起始段，筛选首个标注词起点不晚于
+**2.0 秒**的 source。
+
+训练 source 至少 **4 秒**；val/test 使用正时长的 source。Source 采用原始语句，
+每对 source 来自不同身份目录，均从原始第 0 点对齐，每条 source 在一个集合内参与一次混合。
+混合过程按所选的 `min` 或 `max` 规则处理长度。
+
+文本词数按整条 `min` 混合窗口统计，词时长有超过一半落入窗口时计入统计：
+
+| 集合 | 每 target 平均词数 | 中位数 | 最少–最多 |
+|---|---:|---:|---:|
+| train | 21.19 | 19 | 2–157 |
+| train_large | 21.55 | 19 | 2–173 |
+| val | 19.41 | 17 | 2–98 |
+| test | 19.20 | 17 | 2–100 |
 
 <details>
 <summary>混合协议、空间参数与元数据（可选阅读）</summary>
@@ -119,7 +142,7 @@ bash generate.sh --config conf/mono.yaml --resume
 
 定义两路共同长度为 Nmin，较长长度为 Nmax：
 
-1. 两路从原始第 0 点对齐，在前 Nmin 点计算 RMS，不去均值、不做 VAD。
+1. 两路从原始第 0 点对齐，在前 Nmin 点按 `RMS = sqrt(mean(x²))` 计算 RMS。
 2. 清单 SIR 范围为 [-5, +5] dB，正值表示 s1 更强。两路增益为
    `g1 = 10^(SIR/40) / RMS1`、`g2 = 10^(-SIR/40) / RMS2`。
 3. `min` 输出前 Nmin 点；`max` 输出 Nmax 点，较短 source 尾部补零。
@@ -134,11 +157,11 @@ max 整段的实测 SIR 会受单说话人尾部影响。
 
 整体增益位于 [-6, 0] dB：对 `lrs3_2mix-overall-gain:42:<mix_id>` 计算 SHA256，
 取前 53 位并除以 `2^53` 得到 u，使用 `round(-6 + 6*u, 6)`。
-清单记录最终参数；进程数和执行顺序不改变单通道波形。
+清单记录最终参数；单通道生成在不同进程数和执行顺序下保持确定性。
 
 ## 静态多通道混合
 
-`conf/mc_static.yaml` 定义房间和阵列分布。默认参数：
+`conf/mc_static.yaml` 定义房间和阵列分布。复现数据集时保留以下配置参数：
 
 | 项目 | 配置 |
 |---|---|
@@ -177,7 +200,7 @@ max 整段的实测 SIR 会受单说话人尾部影响。
 
 | 字段 | 含义 |
 |---|---|
-| `num_samples` | 当前版本输出采样点数 |
+| `num_samples` | 当前输出采样点数 |
 | `min_num_samples` | 两路 source 的共同窗口长度 |
 | `source_1_gain` / `source_2_gain` | 含 RMS/SIR 校准、峰值缩放及整体增益的最终系数 |
 | `actual_sir_db` | 单通道 source，或多通道完整混响参考通道的整段实测 SIR |
@@ -207,7 +230,7 @@ max 整段的实测 SIR 会受单说话人尾部影响。
 
 ## 可选：检查与统计
 
-生成完成后，可以检查文件、峰值和元数据；这些命令不是生成前置步骤：
+生成完成后，使用以下命令检查文件、峰值和元数据，并汇总数据集统计：
 
 ```bash
 python scripts/check.py --config conf/mono.yaml --workers 8
@@ -217,8 +240,7 @@ python scripts/statistics.py --config conf/mono.yaml --splits train train_large 
 
 使用与生成时相同的配置和集合。`check.py` 默认在 CPU 上检查已保存文件；
 额外指定 `--lrs3-root /PATHto/LRS3` 会从原始音频重算，多通道重算需要 GPU。
-`statistics.py` 根据固定清单及几何记录计算统计，不读取 WAV。
-`generate.sh` 只负责生成，不会自动执行上述可选命令。
+`statistics.py` 根据固定清单及已有几何记录汇总数据集统计。
 
 ## 许可证
 

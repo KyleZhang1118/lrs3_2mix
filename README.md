@@ -20,7 +20,8 @@ matching `lists/sources.csv`:
 
 Users must obtain the source material with the appropriate permissions. See
 [DATA_LICENSE.md](DATA_LICENSE.md) for the scope of source-media and derived-audio
-licensing. Use Python 3.10 and install dependencies from the repository root:
+licensing. Activate a Python 3.10 environment and install dependencies from the
+repository root:
 
 ```bash
 pip install -r requirements.txt
@@ -65,11 +66,10 @@ bash generate.sh --config conf/mono.yaml
 bash generate.sh --config conf/mc_static.yaml
 ```
 
-The script generates all splits selected in the configuration. Multichannel
-generation automatically samples and saves room and source geometry before
-rendering the audio. There is no need to run individual Python scripts or sample
-spatial scenes separately. Set `CUDA_VISIBLE_DEVICES` before the command to
-select a GPU for multichannel generation.
+The script generates the splits selected in the configuration. Multichannel
+generation samples and saves room and source geometry, then renders the audio.
+Set `CUDA_VISIBLE_DEVICES` before the command to select a GPU for multichannel
+generation.
 
 You can override the splits and worker count on the command line. For example,
 to generate the large mono dataset:
@@ -116,11 +116,12 @@ source images.
 `train` is an exact prefix of `train_large`, with identical parameters for shared
 pairs. Source utterances and speaker-directory IDs are disjoint across
 `train_large`, `val` and `test`. No source utterance is reused within a split.
-`train` contains 28 utterances per speaker-directory ID. Original training
-sources are at least four seconds long.
-LRS3 video-directory IDs serve as speaker identity proxies; cross-directory
-speaker deduplication is not performed. Validation and test splits are defined
-by this dataset.
+Training quotas are constrained to 20–45 sources per speaker-directory ID.
+`train` is nearly balanced: 4 IDs have 27 sources, 992 have 28, and
+4 have 29. Original training sources are at least four seconds long.
+LRS3 video-directory IDs serve as speaker identity proxies, and the dataset
+partition is defined at the directory level. The validation and test splits
+are defined by this dataset.
 
 The fixed lists in this repository define the dataset:
 
@@ -129,9 +130,37 @@ The fixed lists in this repository define the dataset:
 - `lists/{train,train_large,val,test}.csv`: mixture ID, filename, two source IDs,
   shared minimum length, SIR and overall gain.
 
-The generator reads these lists directly rather than resampling pairs. SIR is
-rounded to four decimal places in filenames; generation uses the six-decimal
-values stored in the CSV files.
+The generator mixes sources according to the pairs, lengths, SIR and overall
+gain stored in the CSV lists. SIR is rounded to four decimal places in filenames;
+generation uses the six-decimal values stored in the CSV files.
+
+## Source selection and text annotations
+
+Sources are selected from LRS3 pretrain. The complete selection and pairing
+rules, per-split statistics and CSV checksums are recorded in
+[`lists/selection_protocol.json`](lists/selection_protocol.json).
+
+During data preparation, we observed inaccurate word timestamps in some original
+LRS3 transcripts. The dataset retains the original annotations. Some clips also
+begin with audience applause or laughter. To reduce these extended non-speech
+openings, sources are selected with the first annotated word starting at or
+before **2.0 s**.
+
+Training sources are at least **4 s** long; val/test use sources with positive
+duration. Source selection uses original utterances. Each pair contains two
+different speaker-directory IDs and aligns both sources at their original sample
+zero. Each source participates in one mixture within a split. The mixing process
+applies the selected `min` or `max` length rule.
+
+Text statistics are computed over the complete `min` mixture window. A word is
+counted when more than half of its original duration falls inside this window:
+
+| Split | Mean words/target | Median | Min–max |
+|---|---:|---:|---:|
+| train | 21.19 | 19 | 2–157 |
+| train_large | 21.55 | 19 | 2–173 |
+| val | 19.41 | 17 | 2–98 |
+| test | 19.20 | 17 | 2–100 |
 
 <details>
 <summary>Mixing protocols, spatial parameters and metadata (optional reading)</summary>
@@ -141,7 +170,7 @@ values stored in the CSV files.
 Let Nmin be the shorter source length and Nmax the longer source length:
 
 1. Align both sources at their original sample zero. Compute RMS over the first
-   Nmin samples, without mean subtraction or VAD.
+   Nmin samples as `RMS = sqrt(mean(x²))`.
 2. The listed SIR is in [-5, +5] dB; a positive value makes s1 stronger.
    Source gains are `g1 = 10^(SIR/40) / RMS1` and
    `g2 = 10^(-SIR/40) / RMS2`.
@@ -162,11 +191,12 @@ mixture-to-source-sum error must not exceed 1 LSB.
 Overall gain lies in [-6, 0] dB. Compute SHA256 of
 `lrs3_2mix-overall-gain:42:<mix_id>`, take its first 53 bits, and divide by `2^53`
 to obtain u. The gain is `round(-6 + 6*u, 6)`. Final parameters are stored in the
-lists. Worker count and processing order do not change mono waveforms.
+lists. Mono generation is deterministic across worker counts and processing orders.
 
 ## Static multichannel mixing
 
-`conf/mc_static.yaml` defines the room and array distributions. Defaults are:
+`conf/mc_static.yaml` defines the room and array distributions. Keep these
+settings when reproducing the dataset. The supplied settings are:
 
 | Parameter | Setting |
 |---|---|
@@ -254,8 +284,8 @@ distances and RT60 distributions.
 
 ## Optional: validation and statistics
 
-After generation, you can check files, peaks and metadata. These commands are
-not prerequisites for generation:
+After generation, the following commands check files, peaks and metadata,
+and summarize dataset statistics:
 
 ```bash
 python scripts/check.py --config conf/mono.yaml --workers 8
@@ -266,9 +296,7 @@ python scripts/statistics.py --config conf/mono.yaml --splits train train_large 
 Use the same configuration and splits as for generation. By default, `check.py`
 checks saved files on CPU. Adding `--lrs3-root /PATHto/LRS3` recomputes the output
 from the original audio; multichannel recomputation requires a GPU.
-`statistics.py` computes statistics from fixed lists and geometry records without
-reading WAVs. `generate.sh` only generates data; it does not automatically run
-these optional commands.
+`statistics.py` summarizes the fixed lists and available geometry records.
 
 ## License
 

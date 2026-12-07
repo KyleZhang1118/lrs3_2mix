@@ -1,0 +1,116 @@
+{
+  "scope": "Source selection and fixed pairing; audio rendering is specified by conf/mono.yaml, conf/mc_static.yaml and the README.",
+  "source_split": "LRS3 pretrain",
+  "speaker_identity": "Original video-directory ID proxy; no cross-directory identity deduplication",
+  "first_word_start_max_seconds": 2.0,
+  "original_source_start_sample": 0,
+  "original_training_source_min_samples": 64000,
+  "sample_rate": 16000,
+  "evaluation_source_duration": "positive; no four-second floor",
+  "train_and_train_large_source_quota_per_speaker": {
+    "min": 20,
+    "max": 45
+  },
+  "train_quota_histogram": {
+    "27": 4,
+    "28": 992,
+    "29": 4
+  },
+  "nesting": "train is the exact pair-list prefix of train_large",
+  "text_word_count_protocol": "Use original WORD table entries; retain words with strictly more than 50% duration inside the shared min window. Counts describe oracle labels, not ASR accuracy or arbitrary chunk coverage.",
+  "splits": {
+    "train": {
+      "mixtures": 14000,
+      "targets": 28000,
+      "speaker_quota_min": 27,
+      "speaker_quota_max": 29,
+      "text_words": {
+        "mean": 21.192464285714287,
+        "median": 19.0,
+        "min": 2,
+        "max": 157,
+        "empty_targets": 0,
+        "targets_le5": 105
+      },
+      "speaker_directories": 1000,
+      "sources": 28000
+    },
+    "train_large": {
+      "mixtures": 34000,
+      "targets": 68000,
+      "speaker_quota_min": 20,
+      "speaker_quota_max": 45,
+      "text_words": {
+        "mean": 21.5485,
+        "median": 19.0,
+        "min": 2,
+        "max": 173,
+        "empty_targets": 0,
+        "targets_le5": 258
+      },
+      "speaker_directories": 2285,
+      "sources": 68000
+    },
+    "val": {
+      "mixtures": 3000,
+      "targets": 6000,
+      "speaker_quota_min": 28,
+      "speaker_quota_max": 54,
+      "text_words": {
+        "mean": 19.409333333333333,
+        "median": 17.0,
+        "min": 2,
+        "max": 98,
+        "empty_targets": 0,
+        "targets_le5": 82
+      },
+      "speaker_directories": 150,
+      "sources": 6000
+    },
+    "test": {
+      "mixtures": 3000,
+      "targets": 6000,
+      "speaker_quota_min": 28,
+      "speaker_quota_max": 52,
+      "text_words": {
+        "mean": 19.201,
+        "median": 17.0,
+        "min": 2,
+        "max": 100,
+        "empty_targets": 0,
+        "targets_le5": 76
+      },
+      "speaker_directories": 150,
+      "sources": 6000
+    }
+  },
+  "sha256": {
+    "sources.csv": "090e2b499d324b99ff77136118d13f5941b5bf5d834ceddb452d1f3e5175e99c",
+    "test.csv": "66c871ec52e8048d99294c76c5b64e4800b892e997886d897127b1c24081b330",
+    "train.csv": "05fe6bd279e7f2b79e29d58e1511d7af302a84a2bf1dd02035edeeb88a58b35d",
+    "train_large.csv": "73ee1cbfd060350bfdf5eef933719b032e92d0226aea1de84521b56df78e12d5",
+    "val.csv": "6cb331bec3b59cf1e0bc1665904be2496ae7eeefb1d5b9ba19029eef43a815d9"
+  },
+  "annotation_source": "Original LRS3 WORD alignment tables; no manual timing corrections",
+  "original_source_max_duration_seconds": null,
+  "minimum_annotation_words_in_shared_min_window": 1,
+  "speaker_partition": {
+    "disjoint_splits": [
+      "train_large",
+      "val",
+      "test"
+    ],
+    "unit": "original video-directory ID",
+    "train_subset_of": "train_large"
+  },
+  "pairing": {
+    "sources_per_mixture": 2,
+    "different_speaker_directory_ids": true,
+    "source_reuse_within_split": false,
+    "source_start_sample": 0,
+    "list_num_samples": "minimum of the two original source sample counts",
+    "pairs_resampled_during_generation": false,
+    "train_is_exact_prefix_of_train_large": true,
+    "shared_pairs_have_identical_source_order_sir_and_gain": true
+  }
+}

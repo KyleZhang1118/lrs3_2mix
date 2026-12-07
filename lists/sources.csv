@@ -861,6 +861,7 @@ pretrain/0af00UcTOSc/00020,0af00UcTOSc,195584,16000,wav/pretrain/0af00UcTOSc/000
 pretrain/0af00UcTOSc/00021,0af00UcTOSc,204800,16000,wav/pretrain/0af00UcTOSc/00021.wav
 pretrain/0af00UcTOSc/00022,0af00UcTOSc,82944,16000,wav/pretrain/0af00UcTOSc/00022.wav
 pretrain/0af00UcTOSc/00023,0af00UcTOSc,68608,16000,wav/pretrain/0af00UcTOSc/00023.wav
+pretrain/0af00UcTOSc/00027,0af00UcTOSc,172032,16000,wav/pretrain/0af00UcTOSc/00027.wav
 pretrain/0af00UcTOSc/00028,0af00UcTOSc,168960,16000,wav/pretrain/0af00UcTOSc/00028.wav
 pretrain/0af00UcTOSc/00029,0af00UcTOSc,150528,16000,wav/pretrain/0af00UcTOSc/00029.wav
 pretrain/0af00UcTOSc/00030,0af00UcTOSc,91136,16000,wav/pretrain/0af00UcTOSc/00030.wav
@@ -3852,6 +3853,7 @@ pretrain/2zvjW9arAZ0/00040,2zvjW9arAZ0,84992,16000,wav/pretrain/2zvjW9arAZ0/0004
 pretrain/2zvjW9arAZ0/00042,2zvjW9arAZ0,84992,16000,wav/pretrain/2zvjW9arAZ0/00042.wav
 pretrain/2zvjW9arAZ0/00043,2zvjW9arAZ0,107520,16000,wav/pretrain/2zvjW9arAZ0/00043.wav
 pretrain/2zvjW9arAZ0/00045,2zvjW9arAZ0,92160,16000,wav/pretrain/2zvjW9arAZ0/00045.wav
+pretrain/2zvjW9arAZ0/00047,2zvjW9arAZ0,106496,16000,wav/pretrain/2zvjW9arAZ0/00047.wav
 pretrain/2zvjW9arAZ0/00048,2zvjW9arAZ0,88064,16000,wav/pretrain/2zvjW9arAZ0/00048.wav
 pretrain/2zvjW9arAZ0/00049,2zvjW9arAZ0,71680,16000,wav/pretrain/2zvjW9arAZ0/00049.wav
 pretrain/2zvjW9arAZ0/00053,2zvjW9arAZ0,113664,16000,wav/pretrain/2zvjW9arAZ0/00053.wav
@@ -4190,7 +4192,6 @@ pretrain/3ELnyoso6vI/00029,3ELnyoso6vI,206848,16000,wav/pretrain/3ELnyoso6vI/000
 pretrain/3F2jACWwKdU/00001,3F2jACWwKdU,792576,16000,wav/pretrain/3F2jACWwKdU/00001.wav
 pretrain/3F2jACWwKdU/00002,3F2jACWwKdU,163840,16000,wav/pretrain/3F2jACWwKdU/00002.wav
 pretrain/3F2jACWwKdU/00003,3F2jACWwKdU,76800,16000,wav/pretrain/3F2jACWwKdU/00003.wav
-pretrain/3F2jACWwKdU/00004,3F2jACWwKdU,154624,16000,wav/pretrain/3F2jACWwKdU/00004.wav
 pretrain/3F2jACWwKdU/00005,3F2jACWwKdU,339968,16000,wav/pretrain/3F2jACWwKdU/00005.wav
 pretrain/3F2jACWwKdU/00007,3F2jACWwKdU,99328,16000,wav/pretrain/3F2jACWwKdU/00007.wav
 pretrain/3F2jACWwKdU/00008,3F2jACWwKdU,160768,16000,wav/pretrain/3F2jACWwKdU/00008.wav
@@ -4601,7 +4602,6 @@ pretrain/3VwxWDVKs8k/00009,3VwxWDVKs8k,90112,16000,wav/pretrain/3VwxWDVKs8k/0000
 pretrain/3VwxWDVKs8k/00010,3VwxWDVKs8k,75776,16000,wav/pretrain/3VwxWDVKs8k/00010.wav
 pretrain/3VwxWDVKs8k/00011,3VwxWDVKs8k,67584,16000,wav/pretrain/3VwxWDVKs8k/00011.wav
 pretrain/3VwxWDVKs8k/00012,3VwxWDVKs8k,69632,16000,wav/pretrain/3VwxWDVKs8k/00012.wav
-pretrain/3VwxWDVKs8k/00014,3VwxWDVKs8k,109568,16000,wav/pretrain/3VwxWDVKs8k/00014.wav
 pretrain/3VwxWDVKs8k/00015,3VwxWDVKs8k,101376,16000,wav/pretrain/3VwxWDVKs8k/00015.wav
 pretrain/3VwxWDVKs8k/00016,3VwxWDVKs8k,169984,16000,wav/pretrain/3VwxWDVKs8k/00016.wav
 pretrain/3VwxWDVKs8k/00017,3VwxWDVKs8k,113664,16000,wav/pretrain/3VwxWDVKs8k/00017.wav
@@ -5424,7 +5424,6 @@ pretrain/4AUSqB0RVNY/00020,4AUSqB0RVNY,466944,16000,wav/pretrain/4AUSqB0RVNY/000
 pretrain/4AUSqB0RVNY/00021,4AUSqB0RVNY,76800,16000,wav/pretrain/4AUSqB0RVNY/00021.wav
 pretrain/4AUSqB0RVNY/00022,4AUSqB0RVNY,65536,16000,wav/pretrain/4AUSqB0RVNY/00022.wav
 pretrain/4AUSqB0RVNY/00023,4AUSqB0RVNY,84992,16000,wav/pretrain/4AUSqB0RVNY/00023.wav
-pretrain/4AUSqB0RVNY/00024,4AUSqB0RVNY,135168,16000,wav/pretrain/4AUSqB0RVNY/00024.wav
 pretrain/4AUSqB0RVNY/00026,4AUSqB0RVNY,72704,16000,wav/pretrain/4AUSqB0RVNY/00026.wav
 pretrain/4AUSqB0RVNY/00027,4AUSqB0RVNY,465920,16000,wav/pretrain/4AUSqB0RVNY/00027.wav
 pretrain/4AUSqB0RVNY/00028,4AUSqB0RVNY,82944,16000,wav/pretrain/4AUSqB0RVNY/00028.wav
@@ -6662,6 +6661,7 @@ pretrain/59SRn1SkWAA/00081,59SRn1SkWAA,107520,16000,wav/pretrain/59SRn1SkWAA/000
 pretrain/59SRn1SkWAA/00082,59SRn1SkWAA,148480,16000,wav/pretrain/59SRn1SkWAA/00082.wav
 pretrain/59SRn1SkWAA/00084,59SRn1SkWAA,214016,16000,wav/pretrain/59SRn1SkWAA/00084.wav
 pretrain/59SRn1SkWAA/00085,59SRn1SkWAA,140288,16000,wav/pretrain/59SRn1SkWAA/00085.wav
+pretrain/59SRn1SkWAA/00088,59SRn1SkWAA,123904,16000,wav/pretrain/59SRn1SkWAA/00088.wav
 pretrain/5AN5fPFtV0U/00001,5AN5fPFtV0U,243712,16000,wav/pretrain/5AN5fPFtV0U/00001.wav
 pretrain/5AN5fPFtV0U/00002,5AN5fPFtV0U,107520,16000,wav/pretrain/5AN5fPFtV0U/00002.wav
 pretrain/5AN5fPFtV0U/00003,5AN5fPFtV0U,236544,16000,wav/pretrain/5AN5fPFtV0U/00003.wav
@@ -6823,7 +6823,6 @@ pretrain/5ErKrSyUpEo/00004,5ErKrSyUpEo,234496,16000,wav/pretrain/5ErKrSyUpEo/000
 pretrain/5ErKrSyUpEo/00005,5ErKrSyUpEo,194560,16000,wav/pretrain/5ErKrSyUpEo/00005.wav
 pretrain/5ErKrSyUpEo/00006,5ErKrSyUpEo,164864,16000,wav/pretrain/5ErKrSyUpEo/00006.wav
 pretrain/5ErKrSyUpEo/00007,5ErKrSyUpEo,235520,16000,wav/pretrain/5ErKrSyUpEo/00007.wav
-pretrain/5ErKrSyUpEo/00008,5ErKrSyUpEo,154624,16000,wav/pretrain/5ErKrSyUpEo/00008.wav
 pretrain/5ErKrSyUpEo/00009,5ErKrSyUpEo,113664,16000,wav/pretrain/5ErKrSyUpEo/00009.wav
 pretrain/5ErKrSyUpEo/00010,5ErKrSyUpEo,239616,16000,wav/pretrain/5ErKrSyUpEo/00010.wav
 pretrain/5ErKrSyUpEo/00011,5ErKrSyUpEo,154624,16000,wav/pretrain/5ErKrSyUpEo/00011.wav
@@ -7602,6 +7601,7 @@ pretrain/5nys6iebjHw/00013,5nys6iebjHw,130048,16000,wav/pretrain/5nys6iebjHw/000
 pretrain/5nys6iebjHw/00014,5nys6iebjHw,76800,16000,wav/pretrain/5nys6iebjHw/00014.wav
 pretrain/5nys6iebjHw/00015,5nys6iebjHw,70656,16000,wav/pretrain/5nys6iebjHw/00015.wav
 pretrain/5nys6iebjHw/00016,5nys6iebjHw,135168,16000,wav/pretrain/5nys6iebjHw/00016.wav
+pretrain/5nys6iebjHw/00017,5nys6iebjHw,75776,16000,wav/pretrain/5nys6iebjHw/00017.wav
 pretrain/5nys6iebjHw/00018,5nys6iebjHw,137216,16000,wav/pretrain/5nys6iebjHw/00018.wav
 pretrain/5nys6iebjHw/00019,5nys6iebjHw,126976,16000,wav/pretrain/5nys6iebjHw/00019.wav
 pretrain/5nys6iebjHw/00021,5nys6iebjHw,116736,16000,wav/pretrain/5nys6iebjHw/00021.wav
@@ -7864,6 +7864,7 @@ pretrain/5tUnSuoYKoE/00075,5tUnSuoYKoE,91136,16000,wav/pretrain/5tUnSuoYKoE/0007
 pretrain/5tUnSuoYKoE/00076,5tUnSuoYKoE,141312,16000,wav/pretrain/5tUnSuoYKoE/00076.wav
 pretrain/5tUnSuoYKoE/00079,5tUnSuoYKoE,104448,16000,wav/pretrain/5tUnSuoYKoE/00079.wav
 pretrain/5tUnSuoYKoE/00088,5tUnSuoYKoE,163840,16000,wav/pretrain/5tUnSuoYKoE/00088.wav
+pretrain/5tUnSuoYKoE/00090,5tUnSuoYKoE,140288,16000,wav/pretrain/5tUnSuoYKoE/00090.wav
 pretrain/5tUnSuoYKoE/00091,5tUnSuoYKoE,106496,16000,wav/pretrain/5tUnSuoYKoE/00091.wav
 pretrain/5tal0NkWW1E/00001,5tal0NkWW1E,75776,16000,wav/pretrain/5tal0NkWW1E/00001.wav
 pretrain/5tal0NkWW1E/00002,5tal0NkWW1E,352256,16000,wav/pretrain/5tal0NkWW1E/00002.wav
@@ -8197,6 +8198,7 @@ pretrain/6EghiYSs2ts/00010,6EghiYSs2ts,214016,16000,wav/pretrain/6EghiYSs2ts/000
 pretrain/6EghiYSs2ts/00012,6EghiYSs2ts,74752,16000,wav/pretrain/6EghiYSs2ts/00012.wav
 pretrain/6EghiYSs2ts/00013,6EghiYSs2ts,180224,16000,wav/pretrain/6EghiYSs2ts/00013.wav
 pretrain/6EghiYSs2ts/00014,6EghiYSs2ts,249856,16000,wav/pretrain/6EghiYSs2ts/00014.wav
+pretrain/6EghiYSs2ts/00015,6EghiYSs2ts,70656,16000,wav/pretrain/6EghiYSs2ts/00015.wav
 pretrain/6EghiYSs2ts/00016,6EghiYSs2ts,322560,16000,wav/pretrain/6EghiYSs2ts/00016.wav
 pretrain/6EghiYSs2ts/00017,6EghiYSs2ts,145408,16000,wav/pretrain/6EghiYSs2ts/00017.wav
 pretrain/6EghiYSs2ts/00019,6EghiYSs2ts,634880,16000,wav/pretrain/6EghiYSs2ts/00019.wav
@@ -8664,6 +8666,7 @@ pretrain/6gSwRHScq6M/00046,6gSwRHScq6M,66560,16000,wav/pretrain/6gSwRHScq6M/0004
 pretrain/6gSwRHScq6M/00047,6gSwRHScq6M,101376,16000,wav/pretrain/6gSwRHScq6M/00047.wav
 pretrain/6gSwRHScq6M/00048,6gSwRHScq6M,172032,16000,wav/pretrain/6gSwRHScq6M/00048.wav
 pretrain/6gSwRHScq6M/00049,6gSwRHScq6M,101376,16000,wav/pretrain/6gSwRHScq6M/00049.wav
+pretrain/6gSwRHScq6M/00050,6gSwRHScq6M,109568,16000,wav/pretrain/6gSwRHScq6M/00050.wav
 pretrain/6gSwRHScq6M/00053,6gSwRHScq6M,73728,16000,wav/pretrain/6gSwRHScq6M/00053.wav
 pretrain/6gSwRHScq6M/00055,6gSwRHScq6M,99328,16000,wav/pretrain/6gSwRHScq6M/00055.wav
 pretrain/6gSwRHScq6M/00058,6gSwRHScq6M,99328,16000,wav/pretrain/6gSwRHScq6M/00058.wav
@@ -9518,7 +9521,6 @@ pretrain/7H0USvVSfhU/00045,7H0USvVSfhU,51200,16000,wav/pretrain/7H0USvVSfhU/0004
 pretrain/7H0USvVSfhU/00047,7H0USvVSfhU,147456,16000,wav/pretrain/7H0USvVSfhU/00047.wav
 pretrain/7H0USvVSfhU/00048,7H0USvVSfhU,73728,16000,wav/pretrain/7H0USvVSfhU/00048.wav
 pretrain/7H0USvVSfhU/00049,7H0USvVSfhU,75776,16000,wav/pretrain/7H0USvVSfhU/00049.wav
-pretrain/7Iv2nZnZOrM/00001,7Iv2nZnZOrM,173056,16000,wav/pretrain/7Iv2nZnZOrM/00001.wav
 pretrain/7Iv2nZnZOrM/00002,7Iv2nZnZOrM,176128,16000,wav/pretrain/7Iv2nZnZOrM/00002.wav
 pretrain/7Iv2nZnZOrM/00003,7Iv2nZnZOrM,215040,16000,wav/pretrain/7Iv2nZnZOrM/00003.wav
 pretrain/7Iv2nZnZOrM/00004,7Iv2nZnZOrM,173056,16000,wav/pretrain/7Iv2nZnZOrM/00004.wav
@@ -10769,6 +10771,7 @@ pretrain/85bqT904VWA/00032,85bqT904VWA,304128,16000,wav/pretrain/85bqT904VWA/000
 pretrain/85bqT904VWA/00033,85bqT904VWA,110592,16000,wav/pretrain/85bqT904VWA/00033.wav
 pretrain/85bqT904VWA/00034,85bqT904VWA,138240,16000,wav/pretrain/85bqT904VWA/00034.wav
 pretrain/85bqT904VWA/00035,85bqT904VWA,75776,16000,wav/pretrain/85bqT904VWA/00035.wav
+pretrain/85bqT904VWA/00036,85bqT904VWA,80896,16000,wav/pretrain/85bqT904VWA/00036.wav
 pretrain/85bqT904VWA/00037,85bqT904VWA,148480,16000,wav/pretrain/85bqT904VWA/00037.wav
 pretrain/85bqT904VWA/00038,85bqT904VWA,207872,16000,wav/pretrain/85bqT904VWA/00038.wav
 pretrain/85bqT904VWA/00039,85bqT904VWA,80896,16000,wav/pretrain/85bqT904VWA/00039.wav
@@ -11669,6 +11672,7 @@ pretrain/8rZzHkpyPkc/00051,8rZzHkpyPkc,150528,16000,wav/pretrain/8rZzHkpyPkc/000
 pretrain/8rZzHkpyPkc/00054,8rZzHkpyPkc,84992,16000,wav/pretrain/8rZzHkpyPkc/00054.wav
 pretrain/8rZzHkpyPkc/00055,8rZzHkpyPkc,128000,16000,wav/pretrain/8rZzHkpyPkc/00055.wav
 pretrain/8rZzHkpyPkc/00056,8rZzHkpyPkc,91136,16000,wav/pretrain/8rZzHkpyPkc/00056.wav
+pretrain/8rZzHkpyPkc/00057,8rZzHkpyPkc,130048,16000,wav/pretrain/8rZzHkpyPkc/00057.wav
 pretrain/8rZzHkpyPkc/00060,8rZzHkpyPkc,115712,16000,wav/pretrain/8rZzHkpyPkc/00060.wav
 pretrain/8rZzHkpyPkc/00063,8rZzHkpyPkc,90112,16000,wav/pretrain/8rZzHkpyPkc/00063.wav
 pretrain/8rZzHkpyPkc/00064,8rZzHkpyPkc,83968,16000,wav/pretrain/8rZzHkpyPkc/00064.wav
@@ -12276,6 +12280,7 @@ pretrain/9H38oQBw2HU/00036,9H38oQBw2HU,93184,16000,wav/pretrain/9H38oQBw2HU/0003
 pretrain/9H38oQBw2HU/00037,9H38oQBw2HU,105472,16000,wav/pretrain/9H38oQBw2HU/00037.wav
 pretrain/9H38oQBw2HU/00038,9H38oQBw2HU,120832,16000,wav/pretrain/9H38oQBw2HU/00038.wav
 pretrain/9KACXVScWS4/00001,9KACXVScWS4,158720,16000,wav/pretrain/9KACXVScWS4/00001.wav
+pretrain/9KACXVScWS4/00002,9KACXVScWS4,111616,16000,wav/pretrain/9KACXVScWS4/00002.wav
 pretrain/9KACXVScWS4/00003,9KACXVScWS4,128000,16000,wav/pretrain/9KACXVScWS4/00003.wav
 pretrain/9KACXVScWS4/00004,9KACXVScWS4,130048,16000,wav/pretrain/9KACXVScWS4/00004.wav
 pretrain/9KACXVScWS4/00007,9KACXVScWS4,147456,16000,wav/pretrain/9KACXVScWS4/00007.wav
@@ -16308,6 +16313,7 @@ pretrain/CGksAjzI0go/00057,CGksAjzI0go,314368,16000,wav/pretrain/CGksAjzI0go/000
 pretrain/CGksAjzI0go/00058,CGksAjzI0go,132096,16000,wav/pretrain/CGksAjzI0go/00058.wav
 pretrain/CGksAjzI0go/00059,CGksAjzI0go,139264,16000,wav/pretrain/CGksAjzI0go/00059.wav
 pretrain/CGksAjzI0go/00060,CGksAjzI0go,87040,16000,wav/pretrain/CGksAjzI0go/00060.wav
+pretrain/CGksAjzI0go/00062,CGksAjzI0go,182272,16000,wav/pretrain/CGksAjzI0go/00062.wav
 pretrain/CHxhjDPKfbY/00001,CHxhjDPKfbY,153600,16000,wav/pretrain/CHxhjDPKfbY/00001.wav
 pretrain/CHxhjDPKfbY/00002,CHxhjDPKfbY,117760,16000,wav/pretrain/CHxhjDPKfbY/00002.wav
 pretrain/CHxhjDPKfbY/00003,CHxhjDPKfbY,124928,16000,wav/pretrain/CHxhjDPKfbY/00003.wav
@@ -16894,7 +16900,6 @@ pretrain/Chfoo9NBEow/00017,Chfoo9NBEow,271360,16000,wav/pretrain/Chfoo9NBEow/000
 pretrain/Chfoo9NBEow/00020,Chfoo9NBEow,73728,16000,wav/pretrain/Chfoo9NBEow/00020.wav
 pretrain/Chfoo9NBEow/00021,Chfoo9NBEow,374784,16000,wav/pretrain/Chfoo9NBEow/00021.wav
 pretrain/Chfoo9NBEow/00022,Chfoo9NBEow,104448,16000,wav/pretrain/Chfoo9NBEow/00022.wav
-pretrain/Chfoo9NBEow/00023,Chfoo9NBEow,353280,16000,wav/pretrain/Chfoo9NBEow/00023.wav
 pretrain/Chfoo9NBEow/00024,Chfoo9NBEow,88064,16000,wav/pretrain/Chfoo9NBEow/00024.wav
 pretrain/Chfoo9NBEow/00025,Chfoo9NBEow,156672,16000,wav/pretrain/Chfoo9NBEow/00025.wav
 pretrain/Chfoo9NBEow/00026,Chfoo9NBEow,97280,16000,wav/pretrain/Chfoo9NBEow/00026.wav
@@ -18839,7 +18844,6 @@ pretrain/EBebWBjpWIQ/00024,EBebWBjpWIQ,105472,16000,wav/pretrain/EBebWBjpWIQ/000
 pretrain/EBebWBjpWIQ/00025,EBebWBjpWIQ,122880,16000,wav/pretrain/EBebWBjpWIQ/00025.wav
 pretrain/EBebWBjpWIQ/00028,EBebWBjpWIQ,358400,16000,wav/pretrain/EBebWBjpWIQ/00028.wav
 pretrain/EDLWWP8N6MU/00002,EDLWWP8N6MU,76800,16000,wav/pretrain/EDLWWP8N6MU/00002.wav
-pretrain/EDLWWP8N6MU/00003,EDLWWP8N6MU,240640,16000,wav/pretrain/EDLWWP8N6MU/00003.wav
 pretrain/EDLWWP8N6MU/00004,EDLWWP8N6MU,187392,16000,wav/pretrain/EDLWWP8N6MU/00004.wav
 pretrain/EDLWWP8N6MU/00005,EDLWWP8N6MU,150528,16000,wav/pretrain/EDLWWP8N6MU/00005.wav
 pretrain/EDLWWP8N6MU/00006,EDLWWP8N6MU,133120,16000,wav/pretrain/EDLWWP8N6MU/00006.wav
@@ -19418,6 +19422,7 @@ pretrain/EiTrl0W1QrM/00050,EiTrl0W1QrM,191488,16000,wav/pretrain/EiTrl0W1QrM/000
 pretrain/EiTrl0W1QrM/00051,EiTrl0W1QrM,147456,16000,wav/pretrain/EiTrl0W1QrM/00051.wav
 pretrain/EiTrl0W1QrM/00054,EiTrl0W1QrM,132096,16000,wav/pretrain/EiTrl0W1QrM/00054.wav
 pretrain/EiTrl0W1QrM/00055,EiTrl0W1QrM,131072,16000,wav/pretrain/EiTrl0W1QrM/00055.wav
+pretrain/EiTrl0W1QrM/00058,EiTrl0W1QrM,156672,16000,wav/pretrain/EiTrl0W1QrM/00058.wav
 pretrain/EiTrl0W1QrM/00059,EiTrl0W1QrM,152576,16000,wav/pretrain/EiTrl0W1QrM/00059.wav
 pretrain/EiTrl0W1QrM/00061,EiTrl0W1QrM,182272,16000,wav/pretrain/EiTrl0W1QrM/00061.wav
 pretrain/EiTrl0W1QrM/00065,EiTrl0W1QrM,69632,16000,wav/pretrain/EiTrl0W1QrM/00065.wav
@@ -19457,7 +19462,6 @@ pretrain/EijI8QaExDg/00029,EijI8QaExDg,266240,16000,wav/pretrain/EijI8QaExDg/000
 pretrain/EijI8QaExDg/00030,EijI8QaExDg,135168,16000,wav/pretrain/EijI8QaExDg/00030.wav
 pretrain/EijI8QaExDg/00031,EijI8QaExDg,266240,16000,wav/pretrain/EijI8QaExDg/00031.wav
 pretrain/EijI8QaExDg/00032,EijI8QaExDg,287744,16000,wav/pretrain/EijI8QaExDg/00032.wav
-pretrain/EijI8QaExDg/00033,EijI8QaExDg,291840,16000,wav/pretrain/EijI8QaExDg/00033.wav
 pretrain/EijI8QaExDg/00034,EijI8QaExDg,128000,16000,wav/pretrain/EijI8QaExDg/00034.wav
 pretrain/EijI8QaExDg/00035,EijI8QaExDg,329728,16000,wav/pretrain/EijI8QaExDg/00035.wav
 pretrain/EijI8QaExDg/00036,EijI8QaExDg,288768,16000,wav/pretrain/EijI8QaExDg/00036.wav
@@ -19639,6 +19643,7 @@ pretrain/ErexJkoDhGI/00010,ErexJkoDhGI,137216,16000,wav/pretrain/ErexJkoDhGI/000
 pretrain/ErexJkoDhGI/00011,ErexJkoDhGI,105472,16000,wav/pretrain/ErexJkoDhGI/00011.wav
 pretrain/ErexJkoDhGI/00012,ErexJkoDhGI,100352,16000,wav/pretrain/ErexJkoDhGI/00012.wav
 pretrain/ErexJkoDhGI/00013,ErexJkoDhGI,68608,16000,wav/pretrain/ErexJkoDhGI/00013.wav
+pretrain/ErexJkoDhGI/00015,ErexJkoDhGI,121856,16000,wav/pretrain/ErexJkoDhGI/00015.wav
 pretrain/ErexJkoDhGI/00016,ErexJkoDhGI,124928,16000,wav/pretrain/ErexJkoDhGI/00016.wav
 pretrain/ErexJkoDhGI/00017,ErexJkoDhGI,146432,16000,wav/pretrain/ErexJkoDhGI/00017.wav
 pretrain/ErexJkoDhGI/00018,ErexJkoDhGI,105472,16000,wav/pretrain/ErexJkoDhGI/00018.wav
@@ -19803,6 +19808,7 @@ pretrain/F17SKiAZOxg/00005,F17SKiAZOxg,56320,16000,wav/pretrain/F17SKiAZOxg/0000
 pretrain/F17SKiAZOxg/00006,F17SKiAZOxg,55296,16000,wav/pretrain/F17SKiAZOxg/00006.wav
 pretrain/F17SKiAZOxg/00007,F17SKiAZOxg,74752,16000,wav/pretrain/F17SKiAZOxg/00007.wav
 pretrain/F17SKiAZOxg/00008,F17SKiAZOxg,66560,16000,wav/pretrain/F17SKiAZOxg/00008.wav
+pretrain/F17SKiAZOxg/00009,F17SKiAZOxg,91136,16000,wav/pretrain/F17SKiAZOxg/00009.wav
 pretrain/F17SKiAZOxg/00010,F17SKiAZOxg,105472,16000,wav/pretrain/F17SKiAZOxg/00010.wav
 pretrain/F17SKiAZOxg/00011,F17SKiAZOxg,59392,16000,wav/pretrain/F17SKiAZOxg/00011.wav
 pretrain/F17SKiAZOxg/00012,F17SKiAZOxg,65536,16000,wav/pretrain/F17SKiAZOxg/00012.wav
@@ -20469,6 +20475,7 @@ pretrain/FSNEIwDiCSw/00043,FSNEIwDiCSw,215040,16000,wav/pretrain/FSNEIwDiCSw/000
 pretrain/FSNEIwDiCSw/00045,FSNEIwDiCSw,288768,16000,wav/pretrain/FSNEIwDiCSw/00045.wav
 pretrain/FSNEIwDiCSw/00046,FSNEIwDiCSw,181248,16000,wav/pretrain/FSNEIwDiCSw/00046.wav
 pretrain/FSNEIwDiCSw/00048,FSNEIwDiCSw,490496,16000,wav/pretrain/FSNEIwDiCSw/00048.wav
+pretrain/FSNEIwDiCSw/00052,FSNEIwDiCSw,168960,16000,wav/pretrain/FSNEIwDiCSw/00052.wav
 pretrain/FSNEIwDiCSw/00053,FSNEIwDiCSw,132096,16000,wav/pretrain/FSNEIwDiCSw/00053.wav
 pretrain/FSNEIwDiCSw/00054,FSNEIwDiCSw,336896,16000,wav/pretrain/FSNEIwDiCSw/00054.wav
 pretrain/FSNEIwDiCSw/00055,FSNEIwDiCSw,167936,16000,wav/pretrain/FSNEIwDiCSw/00055.wav
@@ -21294,6 +21301,7 @@ pretrain/G88JZ1DIdg8/00034,G88JZ1DIdg8,112640,16000,wav/pretrain/G88JZ1DIdg8/000
 pretrain/G88JZ1DIdg8/00035,G88JZ1DIdg8,133120,16000,wav/pretrain/G88JZ1DIdg8/00035.wav
 pretrain/G88JZ1DIdg8/00036,G88JZ1DIdg8,81920,16000,wav/pretrain/G88JZ1DIdg8/00036.wav
 pretrain/G88JZ1DIdg8/00037,G88JZ1DIdg8,64512,16000,wav/pretrain/G88JZ1DIdg8/00037.wav
+pretrain/G8cjIBwP52o/00002,G8cjIBwP52o,111616,16000,wav/pretrain/G8cjIBwP52o/00002.wav
 pretrain/G8cjIBwP52o/00003,G8cjIBwP52o,71680,16000,wav/pretrain/G8cjIBwP52o/00003.wav
 pretrain/G8cjIBwP52o/00004,G8cjIBwP52o,81920,16000,wav/pretrain/G8cjIBwP52o/00004.wav
 pretrain/G8cjIBwP52o/00005,G8cjIBwP52o,136192,16000,wav/pretrain/G8cjIBwP52o/00005.wav
@@ -21506,7 +21514,6 @@ pretrain/GCOc31fQi7A/00026,GCOc31fQi7A,92160,16000,wav/pretrain/GCOc31fQi7A/0002
 pretrain/GCOc31fQi7A/00027,GCOc31fQi7A,129024,16000,wav/pretrain/GCOc31fQi7A/00027.wav
 pretrain/GCOc31fQi7A/00028,GCOc31fQi7A,188416,16000,wav/pretrain/GCOc31fQi7A/00028.wav
 pretrain/GCOc31fQi7A/00029,GCOc31fQi7A,79872,16000,wav/pretrain/GCOc31fQi7A/00029.wav
-pretrain/GCOc31fQi7A/00030,GCOc31fQi7A,124928,16000,wav/pretrain/GCOc31fQi7A/00030.wav
 pretrain/GDnYDLERnRE/00001,GDnYDLERnRE,138240,16000,wav/pretrain/GDnYDLERnRE/00001.wav
 pretrain/GDnYDLERnRE/00002,GDnYDLERnRE,289792,16000,wav/pretrain/GDnYDLERnRE/00002.wav
 pretrain/GDnYDLERnRE/00003,GDnYDLERnRE,334848,16000,wav/pretrain/GDnYDLERnRE/00003.wav
@@ -24068,6 +24075,7 @@ pretrain/IJmr7MsS8fw/00041,IJmr7MsS8fw,79872,16000,wav/pretrain/IJmr7MsS8fw/0004
 pretrain/IJmr7MsS8fw/00043,IJmr7MsS8fw,141312,16000,wav/pretrain/IJmr7MsS8fw/00043.wav
 pretrain/IJmr7MsS8fw/00044,IJmr7MsS8fw,167936,16000,wav/pretrain/IJmr7MsS8fw/00044.wav
 pretrain/IJmr7MsS8fw/00046,IJmr7MsS8fw,208896,16000,wav/pretrain/IJmr7MsS8fw/00046.wav
+pretrain/IJmr7MsS8fw/00048,IJmr7MsS8fw,240640,16000,wav/pretrain/IJmr7MsS8fw/00048.wav
 pretrain/IJmr7MsS8fw/00052,IJmr7MsS8fw,354304,16000,wav/pretrain/IJmr7MsS8fw/00052.wav
 pretrain/IJmr7MsS8fw/00053,IJmr7MsS8fw,347136,16000,wav/pretrain/IJmr7MsS8fw/00053.wav
 pretrain/IJmr7MsS8fw/00054,IJmr7MsS8fw,176128,16000,wav/pretrain/IJmr7MsS8fw/00054.wav
@@ -24253,6 +24261,7 @@ pretrain/IRVdiHu1VCc/00002,IRVdiHu1VCc,158720,16000,wav/pretrain/IRVdiHu1VCc/000
 pretrain/IRVdiHu1VCc/00003,IRVdiHu1VCc,237568,16000,wav/pretrain/IRVdiHu1VCc/00003.wav
 pretrain/IRVdiHu1VCc/00005,IRVdiHu1VCc,152576,16000,wav/pretrain/IRVdiHu1VCc/00005.wav
 pretrain/IRVdiHu1VCc/00006,IRVdiHu1VCc,80896,16000,wav/pretrain/IRVdiHu1VCc/00006.wav
+pretrain/IRVdiHu1VCc/00007,IRVdiHu1VCc,81920,16000,wav/pretrain/IRVdiHu1VCc/00007.wav
 pretrain/IRVdiHu1VCc/00008,IRVdiHu1VCc,96256,16000,wav/pretrain/IRVdiHu1VCc/00008.wav
 pretrain/IRVdiHu1VCc/00009,IRVdiHu1VCc,124928,16000,wav/pretrain/IRVdiHu1VCc/00009.wav
 pretrain/IRVdiHu1VCc/00011,IRVdiHu1VCc,91136,16000,wav/pretrain/IRVdiHu1VCc/00011.wav
@@ -25957,7 +25966,6 @@ pretrain/JtSjYnXD83Q/00011,JtSjYnXD83Q,80896,16000,wav/pretrain/JtSjYnXD83Q/0001
 pretrain/JtSjYnXD83Q/00012,JtSjYnXD83Q,332800,16000,wav/pretrain/JtSjYnXD83Q/00012.wav
 pretrain/JtSjYnXD83Q/00013,JtSjYnXD83Q,101376,16000,wav/pretrain/JtSjYnXD83Q/00013.wav
 pretrain/JtSjYnXD83Q/00015,JtSjYnXD83Q,314368,16000,wav/pretrain/JtSjYnXD83Q/00015.wav
-pretrain/JtSjYnXD83Q/00017,JtSjYnXD83Q,89088,16000,wav/pretrain/JtSjYnXD83Q/00017.wav
 pretrain/JtSjYnXD83Q/00018,JtSjYnXD83Q,574464,16000,wav/pretrain/JtSjYnXD83Q/00018.wav
 pretrain/JtSjYnXD83Q/00019,JtSjYnXD83Q,180224,16000,wav/pretrain/JtSjYnXD83Q/00019.wav
 pretrain/JtSjYnXD83Q/00020,JtSjYnXD83Q,288768,16000,wav/pretrain/JtSjYnXD83Q/00020.wav
@@ -26359,6 +26367,7 @@ pretrain/KCr8s57hdzY/00041,KCr8s57hdzY,183296,16000,wav/pretrain/KCr8s57hdzY/000
 pretrain/KCr8s57hdzY/00042,KCr8s57hdzY,335872,16000,wav/pretrain/KCr8s57hdzY/00042.wav
 pretrain/KCr8s57hdzY/00043,KCr8s57hdzY,106496,16000,wav/pretrain/KCr8s57hdzY/00043.wav
 pretrain/KCr8s57hdzY/00044,KCr8s57hdzY,347136,16000,wav/pretrain/KCr8s57hdzY/00044.wav
+pretrain/KCr8s57hdzY/00045,KCr8s57hdzY,142336,16000,wav/pretrain/KCr8s57hdzY/00045.wav
 pretrain/KCr8s57hdzY/00046,KCr8s57hdzY,256000,16000,wav/pretrain/KCr8s57hdzY/00046.wav
 pretrain/KCr8s57hdzY/00047,KCr8s57hdzY,91136,16000,wav/pretrain/KCr8s57hdzY/00047.wav
 pretrain/KCr8s57hdzY/00048,KCr8s57hdzY,215040,16000,wav/pretrain/KCr8s57hdzY/00048.wav
@@ -26666,6 +26675,7 @@ pretrain/KQEWc3LVfyc/00063,KQEWc3LVfyc,167936,16000,wav/pretrain/KQEWc3LVfyc/000
 pretrain/KQEWc3LVfyc/00070,KQEWc3LVfyc,75776,16000,wav/pretrain/KQEWc3LVfyc/00070.wav
 pretrain/KQEWc3LVfyc/00071,KQEWc3LVfyc,173056,16000,wav/pretrain/KQEWc3LVfyc/00071.wav
 pretrain/KQEWc3LVfyc/00072,KQEWc3LVfyc,116736,16000,wav/pretrain/KQEWc3LVfyc/00072.wav
+pretrain/KQEWc3LVfyc/00074,KQEWc3LVfyc,89088,16000,wav/pretrain/KQEWc3LVfyc/00074.wav
 pretrain/KQEWc3LVfyc/00077,KQEWc3LVfyc,74752,16000,wav/pretrain/KQEWc3LVfyc/00077.wav
 pretrain/KQEWc3LVfyc/00078,KQEWc3LVfyc,79872,16000,wav/pretrain/KQEWc3LVfyc/00078.wav
 pretrain/KQEWc3LVfyc/00079,KQEWc3LVfyc,135168,16000,wav/pretrain/KQEWc3LVfyc/00079.wav
@@ -27376,7 +27386,6 @@ pretrain/KzeQSZ3bQ2g/00010,KzeQSZ3bQ2g,78848,16000,wav/pretrain/KzeQSZ3bQ2g/0001
 pretrain/KzeQSZ3bQ2g/00011,KzeQSZ3bQ2g,51200,16000,wav/pretrain/KzeQSZ3bQ2g/00011.wav
 pretrain/KzeQSZ3bQ2g/00012,KzeQSZ3bQ2g,91136,16000,wav/pretrain/KzeQSZ3bQ2g/00012.wav
 pretrain/KzeQSZ3bQ2g/00014,KzeQSZ3bQ2g,98304,16000,wav/pretrain/KzeQSZ3bQ2g/00014.wav
-pretrain/KzeQSZ3bQ2g/00016,KzeQSZ3bQ2g,138240,16000,wav/pretrain/KzeQSZ3bQ2g/00016.wav
 pretrain/KzeQSZ3bQ2g/00017,KzeQSZ3bQ2g,151552,16000,wav/pretrain/KzeQSZ3bQ2g/00017.wav
 pretrain/KzeQSZ3bQ2g/00018,KzeQSZ3bQ2g,110592,16000,wav/pretrain/KzeQSZ3bQ2g/00018.wav
 pretrain/KzeQSZ3bQ2g/00019,KzeQSZ3bQ2g,68608,16000,wav/pretrain/KzeQSZ3bQ2g/00019.wav
@@ -27433,7 +27442,6 @@ pretrain/L51h8BBu7b8/00008,L51h8BBu7b8,285696,16000,wav/pretrain/L51h8BBu7b8/000
 pretrain/L51h8BBu7b8/00009,L51h8BBu7b8,119808,16000,wav/pretrain/L51h8BBu7b8/00009.wav
 pretrain/L51h8BBu7b8/00010,L51h8BBu7b8,411648,16000,wav/pretrain/L51h8BBu7b8/00010.wav
 pretrain/L51h8BBu7b8/00011,L51h8BBu7b8,320512,16000,wav/pretrain/L51h8BBu7b8/00011.wav
-pretrain/L51h8BBu7b8/00012,L51h8BBu7b8,757760,16000,wav/pretrain/L51h8BBu7b8/00012.wav
 pretrain/L51h8BBu7b8/00013,L51h8BBu7b8,180224,16000,wav/pretrain/L51h8BBu7b8/00013.wav
 pretrain/L51h8BBu7b8/00015,L51h8BBu7b8,193536,16000,wav/pretrain/L51h8BBu7b8/00015.wav
 pretrain/L51h8BBu7b8/00016,L51h8BBu7b8,416768,16000,wav/pretrain/L51h8BBu7b8/00016.wav
@@ -29664,7 +29672,6 @@ pretrain/MbdxeFcQtaU/00020,MbdxeFcQtaU,304128,16000,wav/pretrain/MbdxeFcQtaU/000
 pretrain/MbdxeFcQtaU/00021,MbdxeFcQtaU,80896,16000,wav/pretrain/MbdxeFcQtaU/00021.wav
 pretrain/MbdxeFcQtaU/00022,MbdxeFcQtaU,181248,16000,wav/pretrain/MbdxeFcQtaU/00022.wav
 pretrain/MbdxeFcQtaU/00023,MbdxeFcQtaU,92160,16000,wav/pretrain/MbdxeFcQtaU/00023.wav
-pretrain/MbdxeFcQtaU/00024,MbdxeFcQtaU,155648,16000,wav/pretrain/MbdxeFcQtaU/00024.wav
 pretrain/MbdxeFcQtaU/00025,MbdxeFcQtaU,93184,16000,wav/pretrain/MbdxeFcQtaU/00025.wav
 pretrain/MbdxeFcQtaU/00026,MbdxeFcQtaU,66560,16000,wav/pretrain/MbdxeFcQtaU/00026.wav
 pretrain/MbdxeFcQtaU/00027,MbdxeFcQtaU,268288,16000,wav/pretrain/MbdxeFcQtaU/00027.wav
@@ -30840,6 +30847,7 @@ pretrain/NPSelwWdPa0/00025,NPSelwWdPa0,143360,16000,wav/pretrain/NPSelwWdPa0/000
 pretrain/NPSelwWdPa0/00026,NPSelwWdPa0,212992,16000,wav/pretrain/NPSelwWdPa0/00026.wav
 pretrain/NPSelwWdPa0/00027,NPSelwWdPa0,86016,16000,wav/pretrain/NPSelwWdPa0/00027.wav
 pretrain/NPSelwWdPa0/00028,NPSelwWdPa0,411648,16000,wav/pretrain/NPSelwWdPa0/00028.wav
+pretrain/NPSelwWdPa0/00029,NPSelwWdPa0,96256,16000,wav/pretrain/NPSelwWdPa0/00029.wav
 pretrain/NPSelwWdPa0/00030,NPSelwWdPa0,276480,16000,wav/pretrain/NPSelwWdPa0/00030.wav
 pretrain/NPSelwWdPa0/00031,NPSelwWdPa0,404480,16000,wav/pretrain/NPSelwWdPa0/00031.wav
 pretrain/NPSelwWdPa0/00032,NPSelwWdPa0,115712,16000,wav/pretrain/NPSelwWdPa0/00032.wav
@@ -31109,6 +31117,7 @@ pretrain/NZspSEdO2Xk/00061,NZspSEdO2Xk,158720,16000,wav/pretrain/NZspSEdO2Xk/000
 pretrain/NdKEy6vcCMw/00001,NdKEy6vcCMw,80896,16000,wav/pretrain/NdKEy6vcCMw/00001.wav
 pretrain/NdKEy6vcCMw/00003,NdKEy6vcCMw,128000,16000,wav/pretrain/NdKEy6vcCMw/00003.wav
 pretrain/NdKEy6vcCMw/00006,NdKEy6vcCMw,158720,16000,wav/pretrain/NdKEy6vcCMw/00006.wav
+pretrain/NdKEy6vcCMw/00009,NdKEy6vcCMw,104448,16000,wav/pretrain/NdKEy6vcCMw/00009.wav
 pretrain/NdKEy6vcCMw/00011,NdKEy6vcCMw,112640,16000,wav/pretrain/NdKEy6vcCMw/00011.wav
 pretrain/NdKEy6vcCMw/00012,NdKEy6vcCMw,105472,16000,wav/pretrain/NdKEy6vcCMw/00012.wav
 pretrain/NdKEy6vcCMw/00013,NdKEy6vcCMw,91136,16000,wav/pretrain/NdKEy6vcCMw/00013.wav
@@ -31478,6 +31487,7 @@ pretrain/NwmGTM5Py8Y/00019,NwmGTM5Py8Y,143360,16000,wav/pretrain/NwmGTM5Py8Y/000
 pretrain/NwmGTM5Py8Y/00023,NwmGTM5Py8Y,148480,16000,wav/pretrain/NwmGTM5Py8Y/00023.wav
 pretrain/NwmGTM5Py8Y/00025,NwmGTM5Py8Y,94208,16000,wav/pretrain/NwmGTM5Py8Y/00025.wav
 pretrain/NwmGTM5Py8Y/00026,NwmGTM5Py8Y,173056,16000,wav/pretrain/NwmGTM5Py8Y/00026.wav
+pretrain/NwmGTM5Py8Y/00027,NwmGTM5Py8Y,282624,16000,wav/pretrain/NwmGTM5Py8Y/00027.wav
 pretrain/NwmGTM5Py8Y/00029,NwmGTM5Py8Y,109568,16000,wav/pretrain/NwmGTM5Py8Y/00029.wav
 pretrain/NwmGTM5Py8Y/00030,NwmGTM5Py8Y,174080,16000,wav/pretrain/NwmGTM5Py8Y/00030.wav
 pretrain/NwmGTM5Py8Y/00038,NwmGTM5Py8Y,82944,16000,wav/pretrain/NwmGTM5Py8Y/00038.wav
@@ -31662,6 +31672,7 @@ pretrain/OAK1UIbSFio/00031,OAK1UIbSFio,201728,16000,wav/pretrain/OAK1UIbSFio/000
 pretrain/OAK1UIbSFio/00032,OAK1UIbSFio,81920,16000,wav/pretrain/OAK1UIbSFio/00032.wav
 pretrain/OAK1UIbSFio/00034,OAK1UIbSFio,211968,16000,wav/pretrain/OAK1UIbSFio/00034.wav
 pretrain/OAK1UIbSFio/00036,OAK1UIbSFio,138240,16000,wav/pretrain/OAK1UIbSFio/00036.wav
+pretrain/OAK1UIbSFio/00037,OAK1UIbSFio,340992,16000,wav/pretrain/OAK1UIbSFio/00037.wav
 pretrain/OAK1UIbSFio/00039,OAK1UIbSFio,104448,16000,wav/pretrain/OAK1UIbSFio/00039.wav
 pretrain/OAK1UIbSFio/00041,OAK1UIbSFio,104448,16000,wav/pretrain/OAK1UIbSFio/00041.wav
 pretrain/OAK1UIbSFio/00044,OAK1UIbSFio,162816,16000,wav/pretrain/OAK1UIbSFio/00044.wav
@@ -31860,7 +31871,6 @@ pretrain/OKIyDMaxh4w/00020,OKIyDMaxh4w,224256,16000,wav/pretrain/OKIyDMaxh4w/000
 pretrain/OKIyDMaxh4w/00021,OKIyDMaxh4w,98304,16000,wav/pretrain/OKIyDMaxh4w/00021.wav
 pretrain/OKIyDMaxh4w/00022,OKIyDMaxh4w,145408,16000,wav/pretrain/OKIyDMaxh4w/00022.wav
 pretrain/OKIyDMaxh4w/00023,OKIyDMaxh4w,128000,16000,wav/pretrain/OKIyDMaxh4w/00023.wav
-pretrain/OKIyDMaxh4w/00024,OKIyDMaxh4w,102400,16000,wav/pretrain/OKIyDMaxh4w/00024.wav
 pretrain/OKIyDMaxh4w/00025,OKIyDMaxh4w,73728,16000,wav/pretrain/OKIyDMaxh4w/00025.wav
 pretrain/OKIyDMaxh4w/00026,OKIyDMaxh4w,156672,16000,wav/pretrain/OKIyDMaxh4w/00026.wav
 pretrain/OKIyDMaxh4w/00027,OKIyDMaxh4w,122880,16000,wav/pretrain/OKIyDMaxh4w/00027.wav
@@ -33036,7 +33046,6 @@ pretrain/PVzcGhZ8Aeg/00029,PVzcGhZ8Aeg,244736,16000,wav/pretrain/PVzcGhZ8Aeg/000
 pretrain/PVzcGhZ8Aeg/00030,PVzcGhZ8Aeg,165888,16000,wav/pretrain/PVzcGhZ8Aeg/00030.wav
 pretrain/PVzcGhZ8Aeg/00031,PVzcGhZ8Aeg,83968,16000,wav/pretrain/PVzcGhZ8Aeg/00031.wav
 pretrain/PVzcGhZ8Aeg/00032,PVzcGhZ8Aeg,73728,16000,wav/pretrain/PVzcGhZ8Aeg/00032.wav
-pretrain/PVzcGhZ8Aeg/00033,PVzcGhZ8Aeg,157696,16000,wav/pretrain/PVzcGhZ8Aeg/00033.wav
 pretrain/PVzcGhZ8Aeg/00034,PVzcGhZ8Aeg,189440,16000,wav/pretrain/PVzcGhZ8Aeg/00034.wav
 pretrain/PXMJobWlXks/00001,PXMJobWlXks,158720,16000,wav/pretrain/PXMJobWlXks/00001.wav
 pretrain/PXMJobWlXks/00002,PXMJobWlXks,214016,16000,wav/pretrain/PXMJobWlXks/00002.wav
@@ -33357,6 +33366,7 @@ pretrain/Pl8OlkkwRpc/00009,Pl8OlkkwRpc,109568,16000,wav/pretrain/Pl8OlkkwRpc/000
 pretrain/Pl8OlkkwRpc/00010,Pl8OlkkwRpc,112640,16000,wav/pretrain/Pl8OlkkwRpc/00010.wav
 pretrain/Pl8OlkkwRpc/00011,Pl8OlkkwRpc,94208,16000,wav/pretrain/Pl8OlkkwRpc/00011.wav
 pretrain/Pl8OlkkwRpc/00012,Pl8OlkkwRpc,194560,16000,wav/pretrain/Pl8OlkkwRpc/00012.wav
+pretrain/Pl8OlkkwRpc/00013,Pl8OlkkwRpc,89088,16000,wav/pretrain/Pl8OlkkwRpc/00013.wav
 pretrain/Pl8OlkkwRpc/00014,Pl8OlkkwRpc,89088,16000,wav/pretrain/Pl8OlkkwRpc/00014.wav
 pretrain/Pl8OlkkwRpc/00015,Pl8OlkkwRpc,132096,16000,wav/pretrain/Pl8OlkkwRpc/00015.wav
 pretrain/Pl8OlkkwRpc/00016,Pl8OlkkwRpc,91136,16000,wav/pretrain/Pl8OlkkwRpc/00016.wav
@@ -37455,7 +37465,6 @@ pretrain/ScGSlv9dCeY/00028,ScGSlv9dCeY,123904,16000,wav/pretrain/ScGSlv9dCeY/000
 pretrain/ScGSlv9dCeY/00029,ScGSlv9dCeY,201728,16000,wav/pretrain/ScGSlv9dCeY/00029.wav
 pretrain/ScGSlv9dCeY/00030,ScGSlv9dCeY,118784,16000,wav/pretrain/ScGSlv9dCeY/00030.wav
 pretrain/ScGSlv9dCeY/00031,ScGSlv9dCeY,155648,16000,wav/pretrain/ScGSlv9dCeY/00031.wav
-pretrain/ScGSlv9dCeY/00032,ScGSlv9dCeY,140288,16000,wav/pretrain/ScGSlv9dCeY/00032.wav
 pretrain/ScGSlv9dCeY/00033,ScGSlv9dCeY,96256,16000,wav/pretrain/ScGSlv9dCeY/00033.wav
 pretrain/ScGSlv9dCeY/00034,ScGSlv9dCeY,120832,16000,wav/pretrain/ScGSlv9dCeY/00034.wav
 pretrain/ScGSlv9dCeY/00035,ScGSlv9dCeY,103424,16000,wav/pretrain/ScGSlv9dCeY/00035.wav
@@ -37615,7 +37624,6 @@ pretrain/SfHRcaS6r3w/00006,SfHRcaS6r3w,398336,16000,wav/pretrain/SfHRcaS6r3w/000
 pretrain/SfHRcaS6r3w/00007,SfHRcaS6r3w,483328,16000,wav/pretrain/SfHRcaS6r3w/00007.wav
 pretrain/SfHRcaS6r3w/00008,SfHRcaS6r3w,365568,16000,wav/pretrain/SfHRcaS6r3w/00008.wav
 pretrain/SfHRcaS6r3w/00009,SfHRcaS6r3w,228352,16000,wav/pretrain/SfHRcaS6r3w/00009.wav
-pretrain/SfHRcaS6r3w/00010,SfHRcaS6r3w,406528,16000,wav/pretrain/SfHRcaS6r3w/00010.wav
 pretrain/SfHRcaS6r3w/00011,SfHRcaS6r3w,370688,16000,wav/pretrain/SfHRcaS6r3w/00011.wav
 pretrain/SfHRcaS6r3w/00013,SfHRcaS6r3w,89088,16000,wav/pretrain/SfHRcaS6r3w/00013.wav
 pretrain/SfHRcaS6r3w/00014,SfHRcaS6r3w,248832,16000,wav/pretrain/SfHRcaS6r3w/00014.wav
@@ -38476,7 +38484,6 @@ pretrain/Syi9bqfFIdY/00008,Syi9bqfFIdY,184320,16000,wav/pretrain/Syi9bqfFIdY/000
 pretrain/Syi9bqfFIdY/00009,Syi9bqfFIdY,126976,16000,wav/pretrain/Syi9bqfFIdY/00009.wav
 pretrain/Syi9bqfFIdY/00010,Syi9bqfFIdY,61440,16000,wav/pretrain/Syi9bqfFIdY/00010.wav
 pretrain/Syi9bqfFIdY/00011,Syi9bqfFIdY,118784,16000,wav/pretrain/Syi9bqfFIdY/00011.wav
-pretrain/Syi9bqfFIdY/00012,Syi9bqfFIdY,132096,16000,wav/pretrain/Syi9bqfFIdY/00012.wav
 pretrain/Syi9bqfFIdY/00013,Syi9bqfFIdY,83968,16000,wav/pretrain/Syi9bqfFIdY/00013.wav
 pretrain/Syi9bqfFIdY/00014,Syi9bqfFIdY,171008,16000,wav/pretrain/Syi9bqfFIdY/00014.wav
 pretrain/Syi9bqfFIdY/00015,Syi9bqfFIdY,68608,16000,wav/pretrain/Syi9bqfFIdY/00015.wav
@@ -39416,7 +39423,6 @@ pretrain/U2dHczVSCdo/00036,U2dHczVSCdo,234496,16000,wav/pretrain/U2dHczVSCdo/000
 pretrain/U2dHczVSCdo/00037,U2dHczVSCdo,524288,16000,wav/pretrain/U2dHczVSCdo/00037.wav
 pretrain/U2dHczVSCdo/00038,U2dHczVSCdo,99328,16000,wav/pretrain/U2dHczVSCdo/00038.wav
 pretrain/U2dHczVSCdo/00039,U2dHczVSCdo,791552,16000,wav/pretrain/U2dHczVSCdo/00039.wav
-pretrain/U4Lx5rcii38/00001,U4Lx5rcii38,196608,16000,wav/pretrain/U4Lx5rcii38/00001.wav
 pretrain/U4Lx5rcii38/00002,U4Lx5rcii38,114688,16000,wav/pretrain/U4Lx5rcii38/00002.wav
 pretrain/U4Lx5rcii38/00003,U4Lx5rcii38,124928,16000,wav/pretrain/U4Lx5rcii38/00003.wav
 pretrain/U4Lx5rcii38/00004,U4Lx5rcii38,77824,16000,wav/pretrain/U4Lx5rcii38/00004.wav
@@ -41231,6 +41237,7 @@ pretrain/VM6HZqQKhok/00028,VM6HZqQKhok,80896,16000,wav/pretrain/VM6HZqQKhok/0002
 pretrain/VM6HZqQKhok/00030,VM6HZqQKhok,130048,16000,wav/pretrain/VM6HZqQKhok/00030.wav
 pretrain/VM6HZqQKhok/00031,VM6HZqQKhok,70656,16000,wav/pretrain/VM6HZqQKhok/00031.wav
 pretrain/VM6HZqQKhok/00032,VM6HZqQKhok,250880,16000,wav/pretrain/VM6HZqQKhok/00032.wav
+pretrain/VM6HZqQKhok/00033,VM6HZqQKhok,101376,16000,wav/pretrain/VM6HZqQKhok/00033.wav
 pretrain/VM6HZqQKhok/00034,VM6HZqQKhok,245760,16000,wav/pretrain/VM6HZqQKhok/00034.wav
 pretrain/VM6HZqQKhok/00036,VM6HZqQKhok,116736,16000,wav/pretrain/VM6HZqQKhok/00036.wav
 pretrain/VM6HZqQKhok/00037,VM6HZqQKhok,128000,16000,wav/pretrain/VM6HZqQKhok/00037.wav
@@ -41451,7 +41458,6 @@ pretrain/VSbjOJzB7LY/00002,VSbjOJzB7LY,123904,16000,wav/pretrain/VSbjOJzB7LY/000
 pretrain/VSbjOJzB7LY/00003,VSbjOJzB7LY,104448,16000,wav/pretrain/VSbjOJzB7LY/00003.wav
 pretrain/VSbjOJzB7LY/00005,VSbjOJzB7LY,83968,16000,wav/pretrain/VSbjOJzB7LY/00005.wav
 pretrain/VSbjOJzB7LY/00006,VSbjOJzB7LY,66560,16000,wav/pretrain/VSbjOJzB7LY/00006.wav
-pretrain/VSbjOJzB7LY/00007,VSbjOJzB7LY,73728,16000,wav/pretrain/VSbjOJzB7LY/00007.wav
 pretrain/VSbjOJzB7LY/00008,VSbjOJzB7LY,87040,16000,wav/pretrain/VSbjOJzB7LY/00008.wav
 pretrain/VSbjOJzB7LY/00009,VSbjOJzB7LY,75776,16000,wav/pretrain/VSbjOJzB7LY/00009.wav
 pretrain/VSbjOJzB7LY/00010,VSbjOJzB7LY,87040,16000,wav/pretrain/VSbjOJzB7LY/00010.wav
@@ -41974,6 +41980,7 @@ pretrain/VynSxLrtZaY/00036,VynSxLrtZaY,157696,16000,wav/pretrain/VynSxLrtZaY/000
 pretrain/VynSxLrtZaY/00037,VynSxLrtZaY,121856,16000,wav/pretrain/VynSxLrtZaY/00037.wav
 pretrain/VynSxLrtZaY/00038,VynSxLrtZaY,186368,16000,wav/pretrain/VynSxLrtZaY/00038.wav
 pretrain/VynSxLrtZaY/00039,VynSxLrtZaY,92160,16000,wav/pretrain/VynSxLrtZaY/00039.wav
+pretrain/VynSxLrtZaY/00040,VynSxLrtZaY,179200,16000,wav/pretrain/VynSxLrtZaY/00040.wav
 pretrain/VynSxLrtZaY/00041,VynSxLrtZaY,198656,16000,wav/pretrain/VynSxLrtZaY/00041.wav
 pretrain/VynSxLrtZaY/00042,VynSxLrtZaY,184320,16000,wav/pretrain/VynSxLrtZaY/00042.wav
 pretrain/VynSxLrtZaY/00043,VynSxLrtZaY,279552,16000,wav/pretrain/VynSxLrtZaY/00043.wav
@@ -41998,7 +42005,6 @@ pretrain/W0StyxgMk1o/00014,W0StyxgMk1o,153600,16000,wav/pretrain/W0StyxgMk1o/000
 pretrain/W0StyxgMk1o/00015,W0StyxgMk1o,107520,16000,wav/pretrain/W0StyxgMk1o/00015.wav
 pretrain/W0StyxgMk1o/00016,W0StyxgMk1o,121856,16000,wav/pretrain/W0StyxgMk1o/00016.wav
 pretrain/W0StyxgMk1o/00017,W0StyxgMk1o,534528,16000,wav/pretrain/W0StyxgMk1o/00017.wav
-pretrain/W0StyxgMk1o/00018,W0StyxgMk1o,422912,16000,wav/pretrain/W0StyxgMk1o/00018.wav
 pretrain/W0StyxgMk1o/00019,W0StyxgMk1o,99328,16000,wav/pretrain/W0StyxgMk1o/00019.wav
 pretrain/W0StyxgMk1o/00020,W0StyxgMk1o,167936,16000,wav/pretrain/W0StyxgMk1o/00020.wav
 pretrain/W0StyxgMk1o/00021,W0StyxgMk1o,148480,16000,wav/pretrain/W0StyxgMk1o/00021.wav
@@ -42995,6 +43001,7 @@ pretrain/X2et2KO8gcY/00036,X2et2KO8gcY,249856,16000,wav/pretrain/X2et2KO8gcY/000
 pretrain/X41iulkRqZU/00001,X41iulkRqZU,217088,16000,wav/pretrain/X41iulkRqZU/00001.wav
 pretrain/X41iulkRqZU/00002,X41iulkRqZU,235520,16000,wav/pretrain/X41iulkRqZU/00002.wav
 pretrain/X41iulkRqZU/00003,X41iulkRqZU,169984,16000,wav/pretrain/X41iulkRqZU/00003.wav
+pretrain/X41iulkRqZU/00004,X41iulkRqZU,113664,16000,wav/pretrain/X41iulkRqZU/00004.wav
 pretrain/X41iulkRqZU/00005,X41iulkRqZU,210944,16000,wav/pretrain/X41iulkRqZU/00005.wav
 pretrain/X41iulkRqZU/00006,X41iulkRqZU,181248,16000,wav/pretrain/X41iulkRqZU/00006.wav
 pretrain/X41iulkRqZU/00007,X41iulkRqZU,152576,16000,wav/pretrain/X41iulkRqZU/00007.wav
@@ -43010,7 +43017,6 @@ pretrain/X41iulkRqZU/00018,X41iulkRqZU,122880,16000,wav/pretrain/X41iulkRqZU/000
 pretrain/X41iulkRqZU/00019,X41iulkRqZU,168960,16000,wav/pretrain/X41iulkRqZU/00019.wav
 pretrain/X41iulkRqZU/00020,X41iulkRqZU,147456,16000,wav/pretrain/X41iulkRqZU/00020.wav
 pretrain/X41iulkRqZU/00021,X41iulkRqZU,105472,16000,wav/pretrain/X41iulkRqZU/00021.wav
-pretrain/X41iulkRqZU/00022,X41iulkRqZU,179200,16000,wav/pretrain/X41iulkRqZU/00022.wav
 pretrain/X41iulkRqZU/00023,X41iulkRqZU,133120,16000,wav/pretrain/X41iulkRqZU/00023.wav
 pretrain/X41iulkRqZU/00024,X41iulkRqZU,208896,16000,wav/pretrain/X41iulkRqZU/00024.wav
 pretrain/X41iulkRqZU/00025,X41iulkRqZU,274432,16000,wav/pretrain/X41iulkRqZU/00025.wav
@@ -43921,7 +43927,6 @@ pretrain/XvS83nXSf0k/00028,XvS83nXSf0k,186368,16000,wav/pretrain/XvS83nXSf0k/000
 pretrain/XvS83nXSf0k/00030,XvS83nXSf0k,291840,16000,wav/pretrain/XvS83nXSf0k/00030.wav
 pretrain/XvS83nXSf0k/00031,XvS83nXSf0k,275456,16000,wav/pretrain/XvS83nXSf0k/00031.wav
 pretrain/XvS83nXSf0k/00032,XvS83nXSf0k,126976,16000,wav/pretrain/XvS83nXSf0k/00032.wav
-pretrain/XvS83nXSf0k/00033,XvS83nXSf0k,321536,16000,wav/pretrain/XvS83nXSf0k/00033.wav
 pretrain/XvS83nXSf0k/00034,XvS83nXSf0k,145408,16000,wav/pretrain/XvS83nXSf0k/00034.wav
 pretrain/XvS83nXSf0k/00035,XvS83nXSf0k,112640,16000,wav/pretrain/XvS83nXSf0k/00035.wav
 pretrain/XvS83nXSf0k/00036,XvS83nXSf0k,167936,16000,wav/pretrain/XvS83nXSf0k/00036.wav
@@ -45452,7 +45457,6 @@ pretrain/ZBg5QvcZQP8/00006,ZBg5QvcZQP8,83968,16000,wav/pretrain/ZBg5QvcZQP8/0000
 pretrain/ZBg5QvcZQP8/00007,ZBg5QvcZQP8,121856,16000,wav/pretrain/ZBg5QvcZQP8/00007.wav
 pretrain/ZBg5QvcZQP8/00009,ZBg5QvcZQP8,117760,16000,wav/pretrain/ZBg5QvcZQP8/00009.wav
 pretrain/ZBg5QvcZQP8/00010,ZBg5QvcZQP8,153600,16000,wav/pretrain/ZBg5QvcZQP8/00010.wav
-pretrain/ZBg5QvcZQP8/00012,ZBg5QvcZQP8,162816,16000,wav/pretrain/ZBg5QvcZQP8/00012.wav
 pretrain/ZBg5QvcZQP8/00013,ZBg5QvcZQP8,141312,16000,wav/pretrain/ZBg5QvcZQP8/00013.wav
 pretrain/ZBg5QvcZQP8/00014,ZBg5QvcZQP8,117760,16000,wav/pretrain/ZBg5QvcZQP8/00014.wav
 pretrain/ZBg5QvcZQP8/00015,ZBg5QvcZQP8,355328,16000,wav/pretrain/ZBg5QvcZQP8/00015.wav
@@ -46029,6 +46033,7 @@ pretrain/ZpT0cw9bmiw/00023,ZpT0cw9bmiw,241664,16000,wav/pretrain/ZpT0cw9bmiw/000
 pretrain/ZpT0cw9bmiw/00024,ZpT0cw9bmiw,774144,16000,wav/pretrain/ZpT0cw9bmiw/00024.wav
 pretrain/ZpT0cw9bmiw/00025,ZpT0cw9bmiw,82944,16000,wav/pretrain/ZpT0cw9bmiw/00025.wav
 pretrain/ZpT0cw9bmiw/00026,ZpT0cw9bmiw,92160,16000,wav/pretrain/ZpT0cw9bmiw/00026.wav
+pretrain/Zq7QPnqLoUk/00001,Zq7QPnqLoUk,173056,16000,wav/pretrain/Zq7QPnqLoUk/00001.wav
 pretrain/Zq7QPnqLoUk/00002,Zq7QPnqLoUk,178176,16000,wav/pretrain/Zq7QPnqLoUk/00002.wav
 pretrain/Zq7QPnqLoUk/00003,Zq7QPnqLoUk,119808,16000,wav/pretrain/Zq7QPnqLoUk/00003.wav
 pretrain/Zq7QPnqLoUk/00004,Zq7QPnqLoUk,134144,16000,wav/pretrain/Zq7QPnqLoUk/00004.wav
@@ -46052,7 +46057,6 @@ pretrain/Zq7QPnqLoUk/00028,Zq7QPnqLoUk,208896,16000,wav/pretrain/Zq7QPnqLoUk/000
 pretrain/Zq7QPnqLoUk/00029,Zq7QPnqLoUk,126976,16000,wav/pretrain/Zq7QPnqLoUk/00029.wav
 pretrain/Zq7QPnqLoUk/00030,Zq7QPnqLoUk,192512,16000,wav/pretrain/Zq7QPnqLoUk/00030.wav
 pretrain/Zq7QPnqLoUk/00031,Zq7QPnqLoUk,156672,16000,wav/pretrain/Zq7QPnqLoUk/00031.wav
-pretrain/Zq7QPnqLoUk/00032,Zq7QPnqLoUk,190464,16000,wav/pretrain/Zq7QPnqLoUk/00032.wav
 pretrain/Zq7QPnqLoUk/00033,Zq7QPnqLoUk,174080,16000,wav/pretrain/Zq7QPnqLoUk/00033.wav
 pretrain/Zq7QPnqLoUk/00035,Zq7QPnqLoUk,145408,16000,wav/pretrain/Zq7QPnqLoUk/00035.wav
 pretrain/Zq7QPnqLoUk/00038,Zq7QPnqLoUk,114688,16000,wav/pretrain/Zq7QPnqLoUk/00038.wav
@@ -47281,6 +47285,7 @@ pretrain/apbSsILLh28/00003,apbSsILLh28,114688,16000,wav/pretrain/apbSsILLh28/000
 pretrain/apbSsILLh28/00004,apbSsILLh28,80896,16000,wav/pretrain/apbSsILLh28/00004.wav
 pretrain/apbSsILLh28/00005,apbSsILLh28,120832,16000,wav/pretrain/apbSsILLh28/00005.wav
 pretrain/apbSsILLh28/00007,apbSsILLh28,150528,16000,wav/pretrain/apbSsILLh28/00007.wav
+pretrain/apbSsILLh28/00008,apbSsILLh28,117760,16000,wav/pretrain/apbSsILLh28/00008.wav
 pretrain/apbSsILLh28/00009,apbSsILLh28,103424,16000,wav/pretrain/apbSsILLh28/00009.wav
 pretrain/apbSsILLh28/00010,apbSsILLh28,103424,16000,wav/pretrain/apbSsILLh28/00010.wav
 pretrain/apbSsILLh28/00014,apbSsILLh28,106496,16000,wav/pretrain/apbSsILLh28/00014.wav
@@ -48704,6 +48709,7 @@ pretrain/be03wdS5Klc/00026,be03wdS5Klc,387072,16000,wav/pretrain/be03wdS5Klc/000
 pretrain/bf7BXwVeyWw/00001,bf7BXwVeyWw,75776,16000,wav/pretrain/bf7BXwVeyWw/00001.wav
 pretrain/bf7BXwVeyWw/00002,bf7BXwVeyWw,73728,16000,wav/pretrain/bf7BXwVeyWw/00002.wav
 pretrain/bf7BXwVeyWw/00004,bf7BXwVeyWw,53248,16000,wav/pretrain/bf7BXwVeyWw/00004.wav
+pretrain/bf7BXwVeyWw/00005,bf7BXwVeyWw,98304,16000,wav/pretrain/bf7BXwVeyWw/00005.wav
 pretrain/bf7BXwVeyWw/00006,bf7BXwVeyWw,105472,16000,wav/pretrain/bf7BXwVeyWw/00006.wav
 pretrain/bf7BXwVeyWw/00007,bf7BXwVeyWw,76800,16000,wav/pretrain/bf7BXwVeyWw/00007.wav
 pretrain/bf7BXwVeyWw/00009,bf7BXwVeyWw,61440,16000,wav/pretrain/bf7BXwVeyWw/00009.wav
@@ -49129,6 +49135,7 @@ pretrain/btF6nKHo2i0/00002,btF6nKHo2i0,145408,16000,wav/pretrain/btF6nKHo2i0/000
 pretrain/btF6nKHo2i0/00003,btF6nKHo2i0,64512,16000,wav/pretrain/btF6nKHo2i0/00003.wav
 pretrain/btF6nKHo2i0/00004,btF6nKHo2i0,132096,16000,wav/pretrain/btF6nKHo2i0/00004.wav
 pretrain/btF6nKHo2i0/00005,btF6nKHo2i0,105472,16000,wav/pretrain/btF6nKHo2i0/00005.wav
+pretrain/btF6nKHo2i0/00007,btF6nKHo2i0,125952,16000,wav/pretrain/btF6nKHo2i0/00007.wav
 pretrain/btF6nKHo2i0/00008,btF6nKHo2i0,109568,16000,wav/pretrain/btF6nKHo2i0/00008.wav
 pretrain/btF6nKHo2i0/00009,btF6nKHo2i0,195584,16000,wav/pretrain/btF6nKHo2i0/00009.wav
 pretrain/btF6nKHo2i0/00010,btF6nKHo2i0,159744,16000,wav/pretrain/btF6nKHo2i0/00010.wav
@@ -50890,7 +50897,6 @@ pretrain/d6eMdixkoRI/00021,d6eMdixkoRI,99328,16000,wav/pretrain/d6eMdixkoRI/0002
 pretrain/d6eMdixkoRI/00022,d6eMdixkoRI,423936,16000,wav/pretrain/d6eMdixkoRI/00022.wav
 pretrain/d6eMdixkoRI/00023,d6eMdixkoRI,439296,16000,wav/pretrain/d6eMdixkoRI/00023.wav
 pretrain/d6eMdixkoRI/00024,d6eMdixkoRI,723968,16000,wav/pretrain/d6eMdixkoRI/00024.wav
-pretrain/d6eMdixkoRI/00025,d6eMdixkoRI,735232,16000,wav/pretrain/d6eMdixkoRI/00025.wav
 pretrain/d6wGSsAdP0U/00001,d6wGSsAdP0U,147456,16000,wav/pretrain/d6wGSsAdP0U/00001.wav
 pretrain/d6wGSsAdP0U/00002,d6wGSsAdP0U,91136,16000,wav/pretrain/d6wGSsAdP0U/00002.wav
 pretrain/d6wGSsAdP0U/00003,d6wGSsAdP0U,71680,16000,wav/pretrain/d6wGSsAdP0U/00003.wav
@@ -50998,6 +51004,7 @@ pretrain/dE1DuBesGYM/00055,dE1DuBesGYM,133120,16000,wav/pretrain/dE1DuBesGYM/000
 pretrain/dE1DuBesGYM/00057,dE1DuBesGYM,88064,16000,wav/pretrain/dE1DuBesGYM/00057.wav
 pretrain/dE1DuBesGYM/00059,dE1DuBesGYM,78848,16000,wav/pretrain/dE1DuBesGYM/00059.wav
 pretrain/dE1DuBesGYM/00060,dE1DuBesGYM,121856,16000,wav/pretrain/dE1DuBesGYM/00060.wav
+pretrain/dE1DuBesGYM/00063,dE1DuBesGYM,119808,16000,wav/pretrain/dE1DuBesGYM/00063.wav
 pretrain/dE1DuBesGYM/00064,dE1DuBesGYM,79872,16000,wav/pretrain/dE1DuBesGYM/00064.wav
 pretrain/dE1DuBesGYM/00065,dE1DuBesGYM,64512,16000,wav/pretrain/dE1DuBesGYM/00065.wav
 pretrain/dE1DuBesGYM/00066,dE1DuBesGYM,90112,16000,wav/pretrain/dE1DuBesGYM/00066.wav
@@ -51531,7 +51538,6 @@ pretrain/dcySuzHPCWM/00012,dcySuzHPCWM,265216,16000,wav/pretrain/dcySuzHPCWM/000
 pretrain/dcySuzHPCWM/00013,dcySuzHPCWM,133120,16000,wav/pretrain/dcySuzHPCWM/00013.wav
 pretrain/dcySuzHPCWM/00014,dcySuzHPCWM,322560,16000,wav/pretrain/dcySuzHPCWM/00014.wav
 pretrain/dcySuzHPCWM/00015,dcySuzHPCWM,319488,16000,wav/pretrain/dcySuzHPCWM/00015.wav
-pretrain/dcySuzHPCWM/00016,dcySuzHPCWM,191488,16000,wav/pretrain/dcySuzHPCWM/00016.wav
 pretrain/dcySuzHPCWM/00017,dcySuzHPCWM,199680,16000,wav/pretrain/dcySuzHPCWM/00017.wav
 pretrain/dcySuzHPCWM/00018,dcySuzHPCWM,86016,16000,wav/pretrain/dcySuzHPCWM/00018.wav
 pretrain/dcySuzHPCWM/00019,dcySuzHPCWM,349184,16000,wav/pretrain/dcySuzHPCWM/00019.wav
@@ -51552,6 +51558,7 @@ pretrain/dcySuzHPCWM/00033,dcySuzHPCWM,153600,16000,wav/pretrain/dcySuzHPCWM/000
 pretrain/dcySuzHPCWM/00034,dcySuzHPCWM,166912,16000,wav/pretrain/dcySuzHPCWM/00034.wav
 pretrain/dcySuzHPCWM/00036,dcySuzHPCWM,190464,16000,wav/pretrain/dcySuzHPCWM/00036.wav
 pretrain/dcySuzHPCWM/00037,dcySuzHPCWM,75776,16000,wav/pretrain/dcySuzHPCWM/00037.wav
+pretrain/dcySuzHPCWM/00038,dcySuzHPCWM,135168,16000,wav/pretrain/dcySuzHPCWM/00038.wav
 pretrain/dcySuzHPCWM/00039,dcySuzHPCWM,121856,16000,wav/pretrain/dcySuzHPCWM/00039.wav
 pretrain/dcySuzHPCWM/00040,dcySuzHPCWM,193536,16000,wav/pretrain/dcySuzHPCWM/00040.wav
 pretrain/dcySuzHPCWM/00041,dcySuzHPCWM,232448,16000,wav/pretrain/dcySuzHPCWM/00041.wav
@@ -51766,7 +51773,6 @@ pretrain/dk60sYrU2RU/00022,dk60sYrU2RU,100352,16000,wav/pretrain/dk60sYrU2RU/000
 pretrain/dk60sYrU2RU/00023,dk60sYrU2RU,179200,16000,wav/pretrain/dk60sYrU2RU/00023.wav
 pretrain/dk60sYrU2RU/00024,dk60sYrU2RU,162816,16000,wav/pretrain/dk60sYrU2RU/00024.wav
 pretrain/dk60sYrU2RU/00026,dk60sYrU2RU,106496,16000,wav/pretrain/dk60sYrU2RU/00026.wav
-pretrain/dk60sYrU2RU/00027,dk60sYrU2RU,224256,16000,wav/pretrain/dk60sYrU2RU/00027.wav
 pretrain/dk60sYrU2RU/00028,dk60sYrU2RU,96256,16000,wav/pretrain/dk60sYrU2RU/00028.wav
 pretrain/dk60sYrU2RU/00029,dk60sYrU2RU,169984,16000,wav/pretrain/dk60sYrU2RU/00029.wav
 pretrain/dk60sYrU2RU/00030,dk60sYrU2RU,187392,16000,wav/pretrain/dk60sYrU2RU/00030.wav
@@ -52118,6 +52124,7 @@ pretrain/dwU8eavPInw/00021,dwU8eavPInw,91136,16000,wav/pretrain/dwU8eavPInw/0002
 pretrain/dwU8eavPInw/00024,dwU8eavPInw,95232,16000,wav/pretrain/dwU8eavPInw/00024.wav
 pretrain/dwU8eavPInw/00027,dwU8eavPInw,64512,16000,wav/pretrain/dwU8eavPInw/00027.wav
 pretrain/dwU8eavPInw/00028,dwU8eavPInw,76800,16000,wav/pretrain/dwU8eavPInw/00028.wav
+pretrain/dwU8eavPInw/00029,dwU8eavPInw,68608,16000,wav/pretrain/dwU8eavPInw/00029.wav
 pretrain/dwU8eavPInw/00031,dwU8eavPInw,80896,16000,wav/pretrain/dwU8eavPInw/00031.wav
 pretrain/dwU8eavPInw/00032,dwU8eavPInw,104448,16000,wav/pretrain/dwU8eavPInw/00032.wav
 pretrain/dwU8eavPInw/00033,dwU8eavPInw,107520,16000,wav/pretrain/dwU8eavPInw/00033.wav
@@ -52210,7 +52217,6 @@ pretrain/e4PTvXtz4GM/00022,e4PTvXtz4GM,148480,16000,wav/pretrain/e4PTvXtz4GM/000
 pretrain/e4PTvXtz4GM/00023,e4PTvXtz4GM,72704,16000,wav/pretrain/e4PTvXtz4GM/00023.wav
 pretrain/e4PTvXtz4GM/00024,e4PTvXtz4GM,96256,16000,wav/pretrain/e4PTvXtz4GM/00024.wav
 pretrain/e4PTvXtz4GM/00025,e4PTvXtz4GM,67584,16000,wav/pretrain/e4PTvXtz4GM/00025.wav
-pretrain/e4PTvXtz4GM/00026,e4PTvXtz4GM,114688,16000,wav/pretrain/e4PTvXtz4GM/00026.wav
 pretrain/e4PTvXtz4GM/00027,e4PTvXtz4GM,152576,16000,wav/pretrain/e4PTvXtz4GM/00027.wav
 pretrain/e4PTvXtz4GM/00028,e4PTvXtz4GM,79872,16000,wav/pretrain/e4PTvXtz4GM/00028.wav
 pretrain/e4PTvXtz4GM/00029,e4PTvXtz4GM,148480,16000,wav/pretrain/e4PTvXtz4GM/00029.wav
@@ -53049,7 +53055,6 @@ pretrain/esPRsTSlmw8/00028,esPRsTSlmw8,293888,16000,wav/pretrain/esPRsTSlmw8/000
 pretrain/esPRsTSlmw8/00029,esPRsTSlmw8,470016,16000,wav/pretrain/esPRsTSlmw8/00029.wav
 pretrain/esPRsTSlmw8/00031,esPRsTSlmw8,279552,16000,wav/pretrain/esPRsTSlmw8/00031.wav
 pretrain/esPRsTSlmw8/00032,esPRsTSlmw8,423936,16000,wav/pretrain/esPRsTSlmw8/00032.wav
-pretrain/esPRsTSlmw8/00033,esPRsTSlmw8,265216,16000,wav/pretrain/esPRsTSlmw8/00033.wav
 pretrain/esPRsTSlmw8/00034,esPRsTSlmw8,124928,16000,wav/pretrain/esPRsTSlmw8/00034.wav
 pretrain/esPRsTSlmw8/00035,esPRsTSlmw8,133120,16000,wav/pretrain/esPRsTSlmw8/00035.wav
 pretrain/esPRsTSlmw8/00036,esPRsTSlmw8,217088,16000,wav/pretrain/esPRsTSlmw8/00036.wav
@@ -53065,6 +53070,7 @@ pretrain/esugL07XANg/00002,esugL07XANg,164864,16000,wav/pretrain/esugL07XANg/000
 pretrain/esugL07XANg/00004,esugL07XANg,116736,16000,wav/pretrain/esugL07XANg/00004.wav
 pretrain/esugL07XANg/00005,esugL07XANg,109568,16000,wav/pretrain/esugL07XANg/00005.wav
 pretrain/esugL07XANg/00006,esugL07XANg,143360,16000,wav/pretrain/esugL07XANg/00006.wav
+pretrain/esugL07XANg/00010,esugL07XANg,224256,16000,wav/pretrain/esugL07XANg/00010.wav
 pretrain/esugL07XANg/00011,esugL07XANg,191488,16000,wav/pretrain/esugL07XANg/00011.wav
 pretrain/esugL07XANg/00012,esugL07XANg,145408,16000,wav/pretrain/esugL07XANg/00012.wav
 pretrain/esugL07XANg/00013,esugL07XANg,153600,16000,wav/pretrain/esugL07XANg/00013.wav
@@ -54352,7 +54358,6 @@ pretrain/g985z9Wq5gk/00022,g985z9Wq5gk,272384,16000,wav/pretrain/g985z9Wq5gk/000
 pretrain/g985z9Wq5gk/00023,g985z9Wq5gk,376832,16000,wav/pretrain/g985z9Wq5gk/00023.wav
 pretrain/g985z9Wq5gk/00024,g985z9Wq5gk,211968,16000,wav/pretrain/g985z9Wq5gk/00024.wav
 pretrain/g985z9Wq5gk/00026,g985z9Wq5gk,59392,16000,wav/pretrain/g985z9Wq5gk/00026.wav
-pretrain/g985z9Wq5gk/00027,g985z9Wq5gk,155648,16000,wav/pretrain/g985z9Wq5gk/00027.wav
 pretrain/g985z9Wq5gk/00028,g985z9Wq5gk,271360,16000,wav/pretrain/g985z9Wq5gk/00028.wav
 pretrain/g985z9Wq5gk/00029,g985z9Wq5gk,219136,16000,wav/pretrain/g985z9Wq5gk/00029.wav
 pretrain/g985z9Wq5gk/00030,g985z9Wq5gk,268288,16000,wav/pretrain/g985z9Wq5gk/00030.wav
@@ -54484,6 +54489,7 @@ pretrain/gBkIyJ7kfSI/00056,gBkIyJ7kfSI,100352,16000,wav/pretrain/gBkIyJ7kfSI/000
 pretrain/gBkIyJ7kfSI/00057,gBkIyJ7kfSI,191488,16000,wav/pretrain/gBkIyJ7kfSI/00057.wav
 pretrain/gBkIyJ7kfSI/00058,gBkIyJ7kfSI,117760,16000,wav/pretrain/gBkIyJ7kfSI/00058.wav
 pretrain/gBkIyJ7kfSI/00059,gBkIyJ7kfSI,171008,16000,wav/pretrain/gBkIyJ7kfSI/00059.wav
+pretrain/gBkIyJ7kfSI/00060,gBkIyJ7kfSI,133120,16000,wav/pretrain/gBkIyJ7kfSI/00060.wav
 pretrain/gBkIyJ7kfSI/00061,gBkIyJ7kfSI,196608,16000,wav/pretrain/gBkIyJ7kfSI/00061.wav
 pretrain/gBkIyJ7kfSI/00062,gBkIyJ7kfSI,102400,16000,wav/pretrain/gBkIyJ7kfSI/00062.wav
 pretrain/gBkIyJ7kfSI/00063,gBkIyJ7kfSI,112640,16000,wav/pretrain/gBkIyJ7kfSI/00063.wav
@@ -55296,6 +55302,7 @@ pretrain/gmjSazFbpkA/00053,gmjSazFbpkA,317440,16000,wav/pretrain/gmjSazFbpkA/000
 pretrain/gmjSazFbpkA/00055,gmjSazFbpkA,112640,16000,wav/pretrain/gmjSazFbpkA/00055.wav
 pretrain/gmjSazFbpkA/00057,gmjSazFbpkA,209920,16000,wav/pretrain/gmjSazFbpkA/00057.wav
 pretrain/gmjSazFbpkA/00058,gmjSazFbpkA,336896,16000,wav/pretrain/gmjSazFbpkA/00058.wav
+pretrain/gmjSazFbpkA/00059,gmjSazFbpkA,96256,16000,wav/pretrain/gmjSazFbpkA/00059.wav
 pretrain/gmjSazFbpkA/00061,gmjSazFbpkA,122880,16000,wav/pretrain/gmjSazFbpkA/00061.wav
 pretrain/gmjSazFbpkA/00064,gmjSazFbpkA,176128,16000,wav/pretrain/gmjSazFbpkA/00064.wav
 pretrain/gmjSazFbpkA/00065,gmjSazFbpkA,350208,16000,wav/pretrain/gmjSazFbpkA/00065.wav
@@ -55496,6 +55503,7 @@ pretrain/gyPoqFcvt9w/00023,gyPoqFcvt9w,208896,16000,wav/pretrain/gyPoqFcvt9w/000
 pretrain/gyPoqFcvt9w/00024,gyPoqFcvt9w,272384,16000,wav/pretrain/gyPoqFcvt9w/00024.wav
 pretrain/gyPoqFcvt9w/00025,gyPoqFcvt9w,220160,16000,wav/pretrain/gyPoqFcvt9w/00025.wav
 pretrain/gyPoqFcvt9w/00026,gyPoqFcvt9w,137216,16000,wav/pretrain/gyPoqFcvt9w/00026.wav
+pretrain/gyPoqFcvt9w/00028,gyPoqFcvt9w,189440,16000,wav/pretrain/gyPoqFcvt9w/00028.wav
 pretrain/gyPoqFcvt9w/00031,gyPoqFcvt9w,184320,16000,wav/pretrain/gyPoqFcvt9w/00031.wav
 pretrain/gyPoqFcvt9w/00033,gyPoqFcvt9w,143360,16000,wav/pretrain/gyPoqFcvt9w/00033.wav
 pretrain/gyPoqFcvt9w/00039,gyPoqFcvt9w,96256,16000,wav/pretrain/gyPoqFcvt9w/00039.wav
@@ -56232,7 +56240,6 @@ pretrain/hbG89FYKzaY/00003,hbG89FYKzaY,66560,16000,wav/pretrain/hbG89FYKzaY/0000
 pretrain/hbG89FYKzaY/00004,hbG89FYKzaY,642048,16000,wav/pretrain/hbG89FYKzaY/00004.wav
 pretrain/hbG89FYKzaY/00005,hbG89FYKzaY,516096,16000,wav/pretrain/hbG89FYKzaY/00005.wav
 pretrain/hbG89FYKzaY/00006,hbG89FYKzaY,356352,16000,wav/pretrain/hbG89FYKzaY/00006.wav
-pretrain/hbG89FYKzaY/00007,hbG89FYKzaY,638976,16000,wav/pretrain/hbG89FYKzaY/00007.wav
 pretrain/hbG89FYKzaY/00008,hbG89FYKzaY,1015808,16000,wav/pretrain/hbG89FYKzaY/00008.wav
 pretrain/hbG89FYKzaY/00009,hbG89FYKzaY,240640,16000,wav/pretrain/hbG89FYKzaY/00009.wav
 pretrain/hbG89FYKzaY/00010,hbG89FYKzaY,361472,16000,wav/pretrain/hbG89FYKzaY/00010.wav
@@ -56628,7 +56635,6 @@ pretrain/huzhvbrcgeQ/00028,huzhvbrcgeQ,83968,16000,wav/pretrain/huzhvbrcgeQ/0002
 pretrain/hvJ4KlVlqV8/00001,hvJ4KlVlqV8,113664,16000,wav/pretrain/hvJ4KlVlqV8/00001.wav
 pretrain/hvJ4KlVlqV8/00002,hvJ4KlVlqV8,145408,16000,wav/pretrain/hvJ4KlVlqV8/00002.wav
 pretrain/hvJ4KlVlqV8/00003,hvJ4KlVlqV8,106496,16000,wav/pretrain/hvJ4KlVlqV8/00003.wav
-pretrain/hvJ4KlVlqV8/00004,hvJ4KlVlqV8,68608,16000,wav/pretrain/hvJ4KlVlqV8/00004.wav
 pretrain/hvJ4KlVlqV8/00005,hvJ4KlVlqV8,135168,16000,wav/pretrain/hvJ4KlVlqV8/00005.wav
 pretrain/hvJ4KlVlqV8/00006,hvJ4KlVlqV8,66560,16000,wav/pretrain/hvJ4KlVlqV8/00006.wav
 pretrain/hvJ4KlVlqV8/00007,hvJ4KlVlqV8,111616,16000,wav/pretrain/hvJ4KlVlqV8/00007.wav
@@ -56893,7 +56899,6 @@ pretrain/iAZwvTV3CyQ/00034,iAZwvTV3CyQ,536576,16000,wav/pretrain/iAZwvTV3CyQ/000
 pretrain/iAZwvTV3CyQ/00035,iAZwvTV3CyQ,122880,16000,wav/pretrain/iAZwvTV3CyQ/00035.wav
 pretrain/iCvmsMzlF7o/00001,iCvmsMzlF7o,560128,16000,wav/pretrain/iCvmsMzlF7o/00001.wav
 pretrain/iCvmsMzlF7o/00002,iCvmsMzlF7o,87040,16000,wav/pretrain/iCvmsMzlF7o/00002.wav
-pretrain/iCvmsMzlF7o/00003,iCvmsMzlF7o,674816,16000,wav/pretrain/iCvmsMzlF7o/00003.wav
 pretrain/iCvmsMzlF7o/00004,iCvmsMzlF7o,290816,16000,wav/pretrain/iCvmsMzlF7o/00004.wav
 pretrain/iCvmsMzlF7o/00005,iCvmsMzlF7o,73728,16000,wav/pretrain/iCvmsMzlF7o/00005.wav
 pretrain/iCvmsMzlF7o/00006,iCvmsMzlF7o,69632,16000,wav/pretrain/iCvmsMzlF7o/00006.wav
@@ -57405,7 +57410,6 @@ pretrain/iSpwUpdQdyY/00021,iSpwUpdQdyY,71680,16000,wav/pretrain/iSpwUpdQdyY/0002
 pretrain/iSpwUpdQdyY/00024,iSpwUpdQdyY,102400,16000,wav/pretrain/iSpwUpdQdyY/00024.wav
 pretrain/iSpwUpdQdyY/00026,iSpwUpdQdyY,148480,16000,wav/pretrain/iSpwUpdQdyY/00026.wav
 pretrain/iSpwUpdQdyY/00027,iSpwUpdQdyY,107520,16000,wav/pretrain/iSpwUpdQdyY/00027.wav
-pretrain/iSpwUpdQdyY/00028,iSpwUpdQdyY,114688,16000,wav/pretrain/iSpwUpdQdyY/00028.wav
 pretrain/iSpwUpdQdyY/00029,iSpwUpdQdyY,112640,16000,wav/pretrain/iSpwUpdQdyY/00029.wav
 pretrain/iSpwUpdQdyY/00030,iSpwUpdQdyY,138240,16000,wav/pretrain/iSpwUpdQdyY/00030.wav
 pretrain/iSpwUpdQdyY/00031,iSpwUpdQdyY,118784,16000,wav/pretrain/iSpwUpdQdyY/00031.wav
@@ -57417,6 +57421,7 @@ pretrain/iSpwUpdQdyY/00042,iSpwUpdQdyY,88064,16000,wav/pretrain/iSpwUpdQdyY/0004
 pretrain/iSpwUpdQdyY/00045,iSpwUpdQdyY,169984,16000,wav/pretrain/iSpwUpdQdyY/00045.wav
 pretrain/iSpwUpdQdyY/00046,iSpwUpdQdyY,155648,16000,wav/pretrain/iSpwUpdQdyY/00046.wav
 pretrain/iSpwUpdQdyY/00047,iSpwUpdQdyY,148480,16000,wav/pretrain/iSpwUpdQdyY/00047.wav
+pretrain/iSpwUpdQdyY/00048,iSpwUpdQdyY,124928,16000,wav/pretrain/iSpwUpdQdyY/00048.wav
 pretrain/iSpwUpdQdyY/00049,iSpwUpdQdyY,212992,16000,wav/pretrain/iSpwUpdQdyY/00049.wav
 pretrain/iSpwUpdQdyY/00050,iSpwUpdQdyY,218112,16000,wav/pretrain/iSpwUpdQdyY/00050.wav
 pretrain/iSpwUpdQdyY/00051,iSpwUpdQdyY,75776,16000,wav/pretrain/iSpwUpdQdyY/00051.wav
@@ -58176,6 +58181,7 @@ pretrain/j51HsRILGKI/00017,j51HsRILGKI,109568,16000,wav/pretrain/j51HsRILGKI/000
 pretrain/j51HsRILGKI/00022,j51HsRILGKI,138240,16000,wav/pretrain/j51HsRILGKI/00022.wav
 pretrain/j51HsRILGKI/00023,j51HsRILGKI,73728,16000,wav/pretrain/j51HsRILGKI/00023.wav
 pretrain/j51HsRILGKI/00024,j51HsRILGKI,91136,16000,wav/pretrain/j51HsRILGKI/00024.wav
+pretrain/j51HsRILGKI/00028,j51HsRILGKI,86016,16000,wav/pretrain/j51HsRILGKI/00028.wav
 pretrain/j51HsRILGKI/00029,j51HsRILGKI,129024,16000,wav/pretrain/j51HsRILGKI/00029.wav
 pretrain/j51HsRILGKI/00031,j51HsRILGKI,142336,16000,wav/pretrain/j51HsRILGKI/00031.wav
 pretrain/j51HsRILGKI/00033,j51HsRILGKI,188416,16000,wav/pretrain/j51HsRILGKI/00033.wav
@@ -58277,7 +58283,6 @@ pretrain/j7c9b9A2AHc/00071,j7c9b9A2AHc,102400,16000,wav/pretrain/j7c9b9A2AHc/000
 pretrain/j81saupKVpo/00001,j81saupKVpo,94208,16000,wav/pretrain/j81saupKVpo/00001.wav
 pretrain/j81saupKVpo/00002,j81saupKVpo,120832,16000,wav/pretrain/j81saupKVpo/00002.wav
 pretrain/j81saupKVpo/00003,j81saupKVpo,169984,16000,wav/pretrain/j81saupKVpo/00003.wav
-pretrain/j81saupKVpo/00004,j81saupKVpo,134144,16000,wav/pretrain/j81saupKVpo/00004.wav
 pretrain/j81saupKVpo/00005,j81saupKVpo,132096,16000,wav/pretrain/j81saupKVpo/00005.wav
 pretrain/j81saupKVpo/00006,j81saupKVpo,84992,16000,wav/pretrain/j81saupKVpo/00006.wav
 pretrain/j81saupKVpo/00007,j81saupKVpo,112640,16000,wav/pretrain/j81saupKVpo/00007.wav
@@ -58345,7 +58350,6 @@ pretrain/j97WsAz3CDY/00021,j97WsAz3CDY,498688,16000,wav/pretrain/j97WsAz3CDY/000
 pretrain/j97WsAz3CDY/00022,j97WsAz3CDY,1024000,16000,wav/pretrain/j97WsAz3CDY/00022.wav
 pretrain/j97WsAz3CDY/00023,j97WsAz3CDY,270336,16000,wav/pretrain/j97WsAz3CDY/00023.wav
 pretrain/jAGgKE82034/00001,jAGgKE82034,94208,16000,wav/pretrain/jAGgKE82034/00001.wav
-pretrain/jAGgKE82034/00002,jAGgKE82034,150528,16000,wav/pretrain/jAGgKE82034/00002.wav
 pretrain/jAGgKE82034/00003,jAGgKE82034,195584,16000,wav/pretrain/jAGgKE82034/00003.wav
 pretrain/jAGgKE82034/00004,jAGgKE82034,258048,16000,wav/pretrain/jAGgKE82034/00004.wav
 pretrain/jAGgKE82034/00005,jAGgKE82034,109568,16000,wav/pretrain/jAGgKE82034/00005.wav
@@ -58924,7 +58928,6 @@ pretrain/jVBp2nDmg7E/00016,jVBp2nDmg7E,80896,16000,wav/pretrain/jVBp2nDmg7E/0001
 pretrain/jVBp2nDmg7E/00017,jVBp2nDmg7E,722944,16000,wav/pretrain/jVBp2nDmg7E/00017.wav
 pretrain/jVBp2nDmg7E/00019,jVBp2nDmg7E,116736,16000,wav/pretrain/jVBp2nDmg7E/00019.wav
 pretrain/jVBp2nDmg7E/00020,jVBp2nDmg7E,145408,16000,wav/pretrain/jVBp2nDmg7E/00020.wav
-pretrain/jVBp2nDmg7E/00021,jVBp2nDmg7E,263168,16000,wav/pretrain/jVBp2nDmg7E/00021.wav
 pretrain/jVBp2nDmg7E/00022,jVBp2nDmg7E,138240,16000,wav/pretrain/jVBp2nDmg7E/00022.wav
 pretrain/jVBp2nDmg7E/00023,jVBp2nDmg7E,343040,16000,wav/pretrain/jVBp2nDmg7E/00023.wav
 pretrain/jVBp2nDmg7E/00024,jVBp2nDmg7E,522240,16000,wav/pretrain/jVBp2nDmg7E/00024.wav
@@ -61080,6 +61083,7 @@ pretrain/lDq9SQxvsNU/00046,lDq9SQxvsNU,384000,16000,wav/pretrain/lDq9SQxvsNU/000
 pretrain/lDq9SQxvsNU/00047,lDq9SQxvsNU,296960,16000,wav/pretrain/lDq9SQxvsNU/00047.wav
 pretrain/lDq9SQxvsNU/00049,lDq9SQxvsNU,74752,16000,wav/pretrain/lDq9SQxvsNU/00049.wav
 pretrain/lDq9SQxvsNU/00054,lDq9SQxvsNU,241664,16000,wav/pretrain/lDq9SQxvsNU/00054.wav
+pretrain/lDq9SQxvsNU/00055,lDq9SQxvsNU,165888,16000,wav/pretrain/lDq9SQxvsNU/00055.wav
 pretrain/lDq9SQxvsNU/00056,lDq9SQxvsNU,199680,16000,wav/pretrain/lDq9SQxvsNU/00056.wav
 pretrain/lDq9SQxvsNU/00059,lDq9SQxvsNU,224256,16000,wav/pretrain/lDq9SQxvsNU/00059.wav
 pretrain/lDq9SQxvsNU/00060,lDq9SQxvsNU,345088,16000,wav/pretrain/lDq9SQxvsNU/00060.wav
@@ -61369,7 +61373,6 @@ pretrain/lXNE4MD2X2w/00035,lXNE4MD2X2w,192512,16000,wav/pretrain/lXNE4MD2X2w/000
 pretrain/lXNE4MD2X2w/00036,lXNE4MD2X2w,179200,16000,wav/pretrain/lXNE4MD2X2w/00036.wav
 pretrain/lXNE4MD2X2w/00037,lXNE4MD2X2w,307200,16000,wav/pretrain/lXNE4MD2X2w/00037.wav
 pretrain/lXNE4MD2X2w/00038,lXNE4MD2X2w,122880,16000,wav/pretrain/lXNE4MD2X2w/00038.wav
-pretrain/lXNE4MD2X2w/00039,lXNE4MD2X2w,230400,16000,wav/pretrain/lXNE4MD2X2w/00039.wav
 pretrain/lXNE4MD2X2w/00040,lXNE4MD2X2w,124928,16000,wav/pretrain/lXNE4MD2X2w/00040.wav
 pretrain/lYdk1NK9Sr0/00001,lYdk1NK9Sr0,116736,16000,wav/pretrain/lYdk1NK9Sr0/00001.wav
 pretrain/lYdk1NK9Sr0/00002,lYdk1NK9Sr0,97280,16000,wav/pretrain/lYdk1NK9Sr0/00002.wav
@@ -61863,6 +61866,7 @@ pretrain/lwcvhh4pLjE/00017,lwcvhh4pLjE,109568,16000,wav/pretrain/lwcvhh4pLjE/000
 pretrain/lwcvhh4pLjE/00019,lwcvhh4pLjE,152576,16000,wav/pretrain/lwcvhh4pLjE/00019.wav
 pretrain/lwcvhh4pLjE/00021,lwcvhh4pLjE,193536,16000,wav/pretrain/lwcvhh4pLjE/00021.wav
 pretrain/lwcvhh4pLjE/00023,lwcvhh4pLjE,180224,16000,wav/pretrain/lwcvhh4pLjE/00023.wav
+pretrain/lwcvhh4pLjE/00024,lwcvhh4pLjE,76800,16000,wav/pretrain/lwcvhh4pLjE/00024.wav
 pretrain/lwcvhh4pLjE/00027,lwcvhh4pLjE,153600,16000,wav/pretrain/lwcvhh4pLjE/00027.wav
 pretrain/lwcvhh4pLjE/00028,lwcvhh4pLjE,209920,16000,wav/pretrain/lwcvhh4pLjE/00028.wav
 pretrain/lwcvhh4pLjE/00029,lwcvhh4pLjE,281600,16000,wav/pretrain/lwcvhh4pLjE/00029.wav
@@ -61965,7 +61969,6 @@ pretrain/lxovD2LQVUQ/00018,lxovD2LQVUQ,109568,16000,wav/pretrain/lxovD2LQVUQ/000
 pretrain/lxovD2LQVUQ/00019,lxovD2LQVUQ,449536,16000,wav/pretrain/lxovD2LQVUQ/00019.wav
 pretrain/lxovD2LQVUQ/00020,lxovD2LQVUQ,193536,16000,wav/pretrain/lxovD2LQVUQ/00020.wav
 pretrain/lxovD2LQVUQ/00021,lxovD2LQVUQ,295936,16000,wav/pretrain/lxovD2LQVUQ/00021.wav
-pretrain/lxovD2LQVUQ/00023,lxovD2LQVUQ,581632,16000,wav/pretrain/lxovD2LQVUQ/00023.wav
 pretrain/lxovD2LQVUQ/00024,lxovD2LQVUQ,279552,16000,wav/pretrain/lxovD2LQVUQ/00024.wav
 pretrain/lxovD2LQVUQ/00025,lxovD2LQVUQ,627712,16000,wav/pretrain/lxovD2LQVUQ/00025.wav
 pretrain/lyRSK2CZIHQ/00001,lyRSK2CZIHQ,293888,16000,wav/pretrain/lyRSK2CZIHQ/00001.wav
@@ -62744,7 +62747,6 @@ pretrain/mS8tQSTYLgk/00017,mS8tQSTYLgk,273408,16000,wav/pretrain/mS8tQSTYLgk/000
 pretrain/mS8tQSTYLgk/00018,mS8tQSTYLgk,529408,16000,wav/pretrain/mS8tQSTYLgk/00018.wav
 pretrain/mS8tQSTYLgk/00019,mS8tQSTYLgk,194560,16000,wav/pretrain/mS8tQSTYLgk/00019.wav
 pretrain/mS8tQSTYLgk/00020,mS8tQSTYLgk,174080,16000,wav/pretrain/mS8tQSTYLgk/00020.wav
-pretrain/mS8tQSTYLgk/00021,mS8tQSTYLgk,185344,16000,wav/pretrain/mS8tQSTYLgk/00021.wav
 pretrain/mS8tQSTYLgk/00022,mS8tQSTYLgk,733184,16000,wav/pretrain/mS8tQSTYLgk/00022.wav
 pretrain/mS8tQSTYLgk/00023,mS8tQSTYLgk,315392,16000,wav/pretrain/mS8tQSTYLgk/00023.wav
 pretrain/mS8tQSTYLgk/00024,mS8tQSTYLgk,308224,16000,wav/pretrain/mS8tQSTYLgk/00024.wav
@@ -63322,6 +63324,7 @@ pretrain/mkdSXHXhCcw/00060,mkdSXHXhCcw,97280,16000,wav/pretrain/mkdSXHXhCcw/0006
 pretrain/mkdSXHXhCcw/00061,mkdSXHXhCcw,215040,16000,wav/pretrain/mkdSXHXhCcw/00061.wav
 pretrain/mkdSXHXhCcw/00062,mkdSXHXhCcw,280576,16000,wav/pretrain/mkdSXHXhCcw/00062.wav
 pretrain/mkdSXHXhCcw/00065,mkdSXHXhCcw,252928,16000,wav/pretrain/mkdSXHXhCcw/00065.wav
+pretrain/mkdSXHXhCcw/00066,mkdSXHXhCcw,109568,16000,wav/pretrain/mkdSXHXhCcw/00066.wav
 pretrain/mkdSXHXhCcw/00067,mkdSXHXhCcw,128000,16000,wav/pretrain/mkdSXHXhCcw/00067.wav
 pretrain/mkdSXHXhCcw/00069,mkdSXHXhCcw,94208,16000,wav/pretrain/mkdSXHXhCcw/00069.wav
 pretrain/mkdSXHXhCcw/00070,mkdSXHXhCcw,146432,16000,wav/pretrain/mkdSXHXhCcw/00070.wav
@@ -63566,7 +63569,6 @@ pretrain/mwzBJF5Q7Vw/00019,mwzBJF5Q7Vw,216064,16000,wav/pretrain/mwzBJF5Q7Vw/000
 pretrain/mwzBJF5Q7Vw/00020,mwzBJF5Q7Vw,78848,16000,wav/pretrain/mwzBJF5Q7Vw/00020.wav
 pretrain/mwzBJF5Q7Vw/00021,mwzBJF5Q7Vw,256000,16000,wav/pretrain/mwzBJF5Q7Vw/00021.wav
 pretrain/mwzBJF5Q7Vw/00022,mwzBJF5Q7Vw,579584,16000,wav/pretrain/mwzBJF5Q7Vw/00022.wav
-pretrain/mwzBJF5Q7Vw/00023,mwzBJF5Q7Vw,230400,16000,wav/pretrain/mwzBJF5Q7Vw/00023.wav
 pretrain/mwzBJF5Q7Vw/00024,mwzBJF5Q7Vw,80896,16000,wav/pretrain/mwzBJF5Q7Vw/00024.wav
 pretrain/mwzBJF5Q7Vw/00025,mwzBJF5Q7Vw,305152,16000,wav/pretrain/mwzBJF5Q7Vw/00025.wav
 pretrain/mwzBJF5Q7Vw/00026,mwzBJF5Q7Vw,291840,16000,wav/pretrain/mwzBJF5Q7Vw/00026.wav
@@ -65966,7 +65968,6 @@ pretrain/oxpJGynSHJU/00015,oxpJGynSHJU,94208,16000,wav/pretrain/oxpJGynSHJU/0001
 pretrain/oxpJGynSHJU/00016,oxpJGynSHJU,83968,16000,wav/pretrain/oxpJGynSHJU/00016.wav
 pretrain/oxpJGynSHJU/00017,oxpJGynSHJU,97280,16000,wav/pretrain/oxpJGynSHJU/00017.wav
 pretrain/oxpJGynSHJU/00018,oxpJGynSHJU,78848,16000,wav/pretrain/oxpJGynSHJU/00018.wav
-pretrain/oxpJGynSHJU/00019,oxpJGynSHJU,103424,16000,wav/pretrain/oxpJGynSHJU/00019.wav
 pretrain/oxpJGynSHJU/00020,oxpJGynSHJU,129024,16000,wav/pretrain/oxpJGynSHJU/00020.wav
 pretrain/oxpJGynSHJU/00021,oxpJGynSHJU,96256,16000,wav/pretrain/oxpJGynSHJU/00021.wav
 pretrain/oxpJGynSHJU/00023,oxpJGynSHJU,110592,16000,wav/pretrain/oxpJGynSHJU/00023.wav
@@ -66026,6 +66027,7 @@ pretrain/p2MEGk5q1WI/00036,p2MEGk5q1WI,245760,16000,wav/pretrain/p2MEGk5q1WI/000
 pretrain/p2MEGk5q1WI/00038,p2MEGk5q1WI,151552,16000,wav/pretrain/p2MEGk5q1WI/00038.wav
 pretrain/p2MEGk5q1WI/00039,p2MEGk5q1WI,529408,16000,wav/pretrain/p2MEGk5q1WI/00039.wav
 pretrain/p2MEGk5q1WI/00040,p2MEGk5q1WI,86016,16000,wav/pretrain/p2MEGk5q1WI/00040.wav
+pretrain/p2MEGk5q1WI/00041,p2MEGk5q1WI,155648,16000,wav/pretrain/p2MEGk5q1WI/00041.wav
 pretrain/p2MEGk5q1WI/00043,p2MEGk5q1WI,73728,16000,wav/pretrain/p2MEGk5q1WI/00043.wav
 pretrain/p2MEGk5q1WI/00044,p2MEGk5q1WI,123904,16000,wav/pretrain/p2MEGk5q1WI/00044.wav
 pretrain/p2MEGk5q1WI/00045,p2MEGk5q1WI,334848,16000,wav/pretrain/p2MEGk5q1WI/00045.wav
@@ -66998,6 +67000,7 @@ pretrain/potB0voQzNg/00053,potB0voQzNg,265216,16000,wav/pretrain/potB0voQzNg/000
 pretrain/potB0voQzNg/00054,potB0voQzNg,188416,16000,wav/pretrain/potB0voQzNg/00054.wav
 pretrain/potB0voQzNg/00055,potB0voQzNg,109568,16000,wav/pretrain/potB0voQzNg/00055.wav
 pretrain/potB0voQzNg/00056,potB0voQzNg,235520,16000,wav/pretrain/potB0voQzNg/00056.wav
+pretrain/potB0voQzNg/00057,potB0voQzNg,225280,16000,wav/pretrain/potB0voQzNg/00057.wav
 pretrain/potB0voQzNg/00059,potB0voQzNg,195584,16000,wav/pretrain/potB0voQzNg/00059.wav
 pretrain/potB0voQzNg/00061,potB0voQzNg,205824,16000,wav/pretrain/potB0voQzNg/00061.wav
 pretrain/potB0voQzNg/00063,potB0voQzNg,189440,16000,wav/pretrain/potB0voQzNg/00063.wav
@@ -70820,6 +70823,7 @@ pretrain/syjEN3peCJw/00036,syjEN3peCJw,166912,16000,wav/pretrain/syjEN3peCJw/000
 pretrain/syjEN3peCJw/00037,syjEN3peCJw,137216,16000,wav/pretrain/syjEN3peCJw/00037.wav
 pretrain/syjEN3peCJw/00038,syjEN3peCJw,150528,16000,wav/pretrain/syjEN3peCJw/00038.wav
 pretrain/syjEN3peCJw/00039,syjEN3peCJw,66560,16000,wav/pretrain/syjEN3peCJw/00039.wav
+pretrain/syjEN3peCJw/00041,syjEN3peCJw,101376,16000,wav/pretrain/syjEN3peCJw/00041.wav
 pretrain/syjEN3peCJw/00042,syjEN3peCJw,135168,16000,wav/pretrain/syjEN3peCJw/00042.wav
 pretrain/syjEN3peCJw/00043,syjEN3peCJw,116736,16000,wav/pretrain/syjEN3peCJw/00043.wav
 pretrain/syjEN3peCJw/00044,syjEN3peCJw,133120,16000,wav/pretrain/syjEN3peCJw/00044.wav
@@ -70966,7 +70970,6 @@ pretrain/t1sYh9itUvs/00002,t1sYh9itUvs,140288,16000,wav/pretrain/t1sYh9itUvs/000
 pretrain/t1sYh9itUvs/00003,t1sYh9itUvs,114688,16000,wav/pretrain/t1sYh9itUvs/00003.wav
 pretrain/t1sYh9itUvs/00004,t1sYh9itUvs,65536,16000,wav/pretrain/t1sYh9itUvs/00004.wav
 pretrain/t1sYh9itUvs/00006,t1sYh9itUvs,138240,16000,wav/pretrain/t1sYh9itUvs/00006.wav
-pretrain/t1sYh9itUvs/00009,t1sYh9itUvs,101376,16000,wav/pretrain/t1sYh9itUvs/00009.wav
 pretrain/t1sYh9itUvs/00010,t1sYh9itUvs,189440,16000,wav/pretrain/t1sYh9itUvs/00010.wav
 pretrain/t1sYh9itUvs/00011,t1sYh9itUvs,65536,16000,wav/pretrain/t1sYh9itUvs/00011.wav
 pretrain/t1sYh9itUvs/00014,t1sYh9itUvs,132096,16000,wav/pretrain/t1sYh9itUvs/00014.wav
@@ -71262,6 +71265,7 @@ pretrain/tH5iEf9oxaI/00058,tH5iEf9oxaI,332800,16000,wav/pretrain/tH5iEf9oxaI/000
 pretrain/tH5iEf9oxaI/00059,tH5iEf9oxaI,67584,16000,wav/pretrain/tH5iEf9oxaI/00059.wav
 pretrain/tH5iEf9oxaI/00060,tH5iEf9oxaI,86016,16000,wav/pretrain/tH5iEf9oxaI/00060.wav
 pretrain/tH5iEf9oxaI/00061,tH5iEf9oxaI,202752,16000,wav/pretrain/tH5iEf9oxaI/00061.wav
+pretrain/tH5iEf9oxaI/00062,tH5iEf9oxaI,111616,16000,wav/pretrain/tH5iEf9oxaI/00062.wav
 pretrain/tH5iEf9oxaI/00063,tH5iEf9oxaI,140288,16000,wav/pretrain/tH5iEf9oxaI/00063.wav
 pretrain/tH5iEf9oxaI/00064,tH5iEf9oxaI,76800,16000,wav/pretrain/tH5iEf9oxaI/00064.wav
 pretrain/tMQ4OxOxgrc/00001,tMQ4OxOxgrc,96256,16000,wav/pretrain/tMQ4OxOxgrc/00001.wav
@@ -71477,7 +71481,6 @@ pretrain/tTvIEUGCigk/00032,tTvIEUGCigk,184320,16000,wav/pretrain/tTvIEUGCigk/000
 pretrain/tTvIEUGCigk/00033,tTvIEUGCigk,326656,16000,wav/pretrain/tTvIEUGCigk/00033.wav
 pretrain/tTvIEUGCigk/00034,tTvIEUGCigk,375808,16000,wav/pretrain/tTvIEUGCigk/00034.wav
 pretrain/tTvIEUGCigk/00035,tTvIEUGCigk,153600,16000,wav/pretrain/tTvIEUGCigk/00035.wav
-pretrain/tTvIEUGCigk/00036,tTvIEUGCigk,204800,16000,wav/pretrain/tTvIEUGCigk/00036.wav
 pretrain/tTvIEUGCigk/00037,tTvIEUGCigk,465920,16000,wav/pretrain/tTvIEUGCigk/00037.wav
 pretrain/tTvIEUGCigk/00038,tTvIEUGCigk,97280,16000,wav/pretrain/tTvIEUGCigk/00038.wav
 pretrain/tTvIEUGCigk/00039,tTvIEUGCigk,107520,16000,wav/pretrain/tTvIEUGCigk/00039.wav
@@ -71558,7 +71561,6 @@ pretrain/tVIaoQrnAxY/00016,tVIaoQrnAxY,88064,16000,wav/pretrain/tVIaoQrnAxY/0001
 pretrain/tVIaoQrnAxY/00017,tVIaoQrnAxY,121856,16000,wav/pretrain/tVIaoQrnAxY/00017.wav
 pretrain/tVIaoQrnAxY/00018,tVIaoQrnAxY,225280,16000,wav/pretrain/tVIaoQrnAxY/00018.wav
 pretrain/tVIaoQrnAxY/00019,tVIaoQrnAxY,128000,16000,wav/pretrain/tVIaoQrnAxY/00019.wav
-pretrain/tVIaoQrnAxY/00021,tVIaoQrnAxY,76800,16000,wav/pretrain/tVIaoQrnAxY/00021.wav
 pretrain/tVIaoQrnAxY/00022,tVIaoQrnAxY,173056,16000,wav/pretrain/tVIaoQrnAxY/00022.wav
 pretrain/tVIaoQrnAxY/00023,tVIaoQrnAxY,137216,16000,wav/pretrain/tVIaoQrnAxY/00023.wav
 pretrain/tVIaoQrnAxY/00024,tVIaoQrnAxY,287744,16000,wav/pretrain/tVIaoQrnAxY/00024.wav
@@ -72115,6 +72117,7 @@ pretrain/ts9JpM0gHMU/00057,ts9JpM0gHMU,178176,16000,wav/pretrain/ts9JpM0gHMU/000
 pretrain/ts9JpM0gHMU/00059,ts9JpM0gHMU,133120,16000,wav/pretrain/ts9JpM0gHMU/00059.wav
 pretrain/ts9JpM0gHMU/00060,ts9JpM0gHMU,159744,16000,wav/pretrain/ts9JpM0gHMU/00060.wav
 pretrain/ts9JpM0gHMU/00061,ts9JpM0gHMU,138240,16000,wav/pretrain/ts9JpM0gHMU/00061.wav
+pretrain/ts9JpM0gHMU/00062,ts9JpM0gHMU,68608,16000,wav/pretrain/ts9JpM0gHMU/00062.wav
 pretrain/tsgvhP07BC8/00001,tsgvhP07BC8,111616,16000,wav/pretrain/tsgvhP07BC8/00001.wav
 pretrain/tsgvhP07BC8/00004,tsgvhP07BC8,142336,16000,wav/pretrain/tsgvhP07BC8/00004.wav
 pretrain/tsgvhP07BC8/00005,tsgvhP07BC8,211968,16000,wav/pretrain/tsgvhP07BC8/00005.wav
@@ -72814,7 +72817,6 @@ pretrain/uKByBgqxOw4/00005,uKByBgqxOw4,144384,16000,wav/pretrain/uKByBgqxOw4/000
 pretrain/uKByBgqxOw4/00006,uKByBgqxOw4,227328,16000,wav/pretrain/uKByBgqxOw4/00006.wav
 pretrain/uKByBgqxOw4/00007,uKByBgqxOw4,132096,16000,wav/pretrain/uKByBgqxOw4/00007.wav
 pretrain/uKByBgqxOw4/00008,uKByBgqxOw4,92160,16000,wav/pretrain/uKByBgqxOw4/00008.wav
-pretrain/uKByBgqxOw4/00009,uKByBgqxOw4,122880,16000,wav/pretrain/uKByBgqxOw4/00009.wav
 pretrain/uKByBgqxOw4/00010,uKByBgqxOw4,464896,16000,wav/pretrain/uKByBgqxOw4/00010.wav
 pretrain/uKByBgqxOw4/00011,uKByBgqxOw4,199680,16000,wav/pretrain/uKByBgqxOw4/00011.wav
 pretrain/uKByBgqxOw4/00012,uKByBgqxOw4,91136,16000,wav/pretrain/uKByBgqxOw4/00012.wav
@@ -73110,7 +73112,6 @@ pretrain/uSTmKo75gJI/00006,uSTmKo75gJI,96256,16000,wav/pretrain/uSTmKo75gJI/0000
 pretrain/uSTmKo75gJI/00007,uSTmKo75gJI,252928,16000,wav/pretrain/uSTmKo75gJI/00007.wav
 pretrain/uSTmKo75gJI/00008,uSTmKo75gJI,234496,16000,wav/pretrain/uSTmKo75gJI/00008.wav
 pretrain/uSTmKo75gJI/00009,uSTmKo75gJI,153600,16000,wav/pretrain/uSTmKo75gJI/00009.wav
-pretrain/uSTmKo75gJI/00010,uSTmKo75gJI,81920,16000,wav/pretrain/uSTmKo75gJI/00010.wav
 pretrain/uSTmKo75gJI/00011,uSTmKo75gJI,74752,16000,wav/pretrain/uSTmKo75gJI/00011.wav
 pretrain/uSTmKo75gJI/00012,uSTmKo75gJI,183296,16000,wav/pretrain/uSTmKo75gJI/00012.wav
 pretrain/uSTmKo75gJI/00013,uSTmKo75gJI,140288,16000,wav/pretrain/uSTmKo75gJI/00013.wav
@@ -73401,6 +73402,7 @@ pretrain/uYaF8pSTNSU/00032,uYaF8pSTNSU,60416,16000,wav/pretrain/uYaF8pSTNSU/0003
 pretrain/uYaF8pSTNSU/00033,uYaF8pSTNSU,107520,16000,wav/pretrain/uYaF8pSTNSU/00033.wav
 pretrain/uYaF8pSTNSU/00034,uYaF8pSTNSU,65536,16000,wav/pretrain/uYaF8pSTNSU/00034.wav
 pretrain/uYaF8pSTNSU/00035,uYaF8pSTNSU,66560,16000,wav/pretrain/uYaF8pSTNSU/00035.wav
+pretrain/uYaF8pSTNSU/00040,uYaF8pSTNSU,93184,16000,wav/pretrain/uYaF8pSTNSU/00040.wav
 pretrain/uYaF8pSTNSU/00041,uYaF8pSTNSU,82944,16000,wav/pretrain/uYaF8pSTNSU/00041.wav
 pretrain/uYaF8pSTNSU/00043,uYaF8pSTNSU,86016,16000,wav/pretrain/uYaF8pSTNSU/00043.wav
 pretrain/uYaF8pSTNSU/00044,uYaF8pSTNSU,181248,16000,wav/pretrain/uYaF8pSTNSU/00044.wav
@@ -73881,7 +73883,6 @@ pretrain/utV1sdjr4PY/00019,utV1sdjr4PY,90112,16000,wav/pretrain/utV1sdjr4PY/0001
 pretrain/utV1sdjr4PY/00020,utV1sdjr4PY,254976,16000,wav/pretrain/utV1sdjr4PY/00020.wav
 pretrain/utV1sdjr4PY/00021,utV1sdjr4PY,168960,16000,wav/pretrain/utV1sdjr4PY/00021.wav
 pretrain/utV1sdjr4PY/00022,utV1sdjr4PY,163840,16000,wav/pretrain/utV1sdjr4PY/00022.wav
-pretrain/utV1sdjr4PY/00023,utV1sdjr4PY,316416,16000,wav/pretrain/utV1sdjr4PY/00023.wav
 pretrain/utV1sdjr4PY/00024,utV1sdjr4PY,203776,16000,wav/pretrain/utV1sdjr4PY/00024.wav
 pretrain/utV1sdjr4PY/00025,utV1sdjr4PY,441344,16000,wav/pretrain/utV1sdjr4PY/00025.wav
 pretrain/utV1sdjr4PY/00026,utV1sdjr4PY,217088,16000,wav/pretrain/utV1sdjr4PY/00026.wav
@@ -74502,7 +74503,6 @@ pretrain/vNpmq6OkSQQ/00024,vNpmq6OkSQQ,153600,16000,wav/pretrain/vNpmq6OkSQQ/000
 pretrain/vNpmq6OkSQQ/00025,vNpmq6OkSQQ,208896,16000,wav/pretrain/vNpmq6OkSQQ/00025.wav
 pretrain/vNpmq6OkSQQ/00026,vNpmq6OkSQQ,169984,16000,wav/pretrain/vNpmq6OkSQQ/00026.wav
 pretrain/vNpmq6OkSQQ/00027,vNpmq6OkSQQ,154624,16000,wav/pretrain/vNpmq6OkSQQ/00027.wav
-pretrain/vNpmq6OkSQQ/00028,vNpmq6OkSQQ,176128,16000,wav/pretrain/vNpmq6OkSQQ/00028.wav
 pretrain/vNpmq6OkSQQ/00029,vNpmq6OkSQQ,124928,16000,wav/pretrain/vNpmq6OkSQQ/00029.wav
 pretrain/vNpmq6OkSQQ/00030,vNpmq6OkSQQ,192512,16000,wav/pretrain/vNpmq6OkSQQ/00030.wav
 pretrain/vNpmq6OkSQQ/00033,vNpmq6OkSQQ,178176,16000,wav/pretrain/vNpmq6OkSQQ/00033.wav
@@ -75770,7 +75770,6 @@ pretrain/wN3ovSzal3g/00003,wN3ovSzal3g,125952,16000,wav/pretrain/wN3ovSzal3g/000
 pretrain/wN3ovSzal3g/00004,wN3ovSzal3g,231424,16000,wav/pretrain/wN3ovSzal3g/00004.wav
 pretrain/wN3ovSzal3g/00005,wN3ovSzal3g,805888,16000,wav/pretrain/wN3ovSzal3g/00005.wav
 pretrain/wN3ovSzal3g/00006,wN3ovSzal3g,429056,16000,wav/pretrain/wN3ovSzal3g/00006.wav
-pretrain/wN3ovSzal3g/00007,wN3ovSzal3g,234496,16000,wav/pretrain/wN3ovSzal3g/00007.wav
 pretrain/wN3ovSzal3g/00009,wN3ovSzal3g,145408,16000,wav/pretrain/wN3ovSzal3g/00009.wav
 pretrain/wN3ovSzal3g/00010,wN3ovSzal3g,642048,16000,wav/pretrain/wN3ovSzal3g/00010.wav
 pretrain/wN3ovSzal3g/00011,wN3ovSzal3g,702464,16000,wav/pretrain/wN3ovSzal3g/00011.wav
@@ -76334,6 +76333,7 @@ pretrain/wgPLGS1BvQo/00013,wgPLGS1BvQo,135168,16000,wav/pretrain/wgPLGS1BvQo/000
 pretrain/wgPLGS1BvQo/00014,wgPLGS1BvQo,203776,16000,wav/pretrain/wgPLGS1BvQo/00014.wav
 pretrain/wgPLGS1BvQo/00015,wgPLGS1BvQo,68608,16000,wav/pretrain/wgPLGS1BvQo/00015.wav
 pretrain/wgPLGS1BvQo/00016,wgPLGS1BvQo,101376,16000,wav/pretrain/wgPLGS1BvQo/00016.wav
+pretrain/wgPLGS1BvQo/00017,wgPLGS1BvQo,68608,16000,wav/pretrain/wgPLGS1BvQo/00017.wav
 pretrain/wgPLGS1BvQo/00019,wgPLGS1BvQo,185344,16000,wav/pretrain/wgPLGS1BvQo/00019.wav
 pretrain/wgPLGS1BvQo/00020,wgPLGS1BvQo,201728,16000,wav/pretrain/wgPLGS1BvQo/00020.wav
 pretrain/wgPLGS1BvQo/00022,wgPLGS1BvQo,196608,16000,wav/pretrain/wgPLGS1BvQo/00022.wav

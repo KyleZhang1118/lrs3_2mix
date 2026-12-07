@@ -10,13 +10,13 @@ output:
   # Use separate output directories for min and max; change this path with length.
   root: /PATHto/lrs3_2mix/mono_min
 
-# FIXED DATASET PROTOCOL: do not change these values for this dataset.
+# length selects the supported min/max output length. Other mixing values are fixed.
 # The script validates them against the protocol and the fixed pair lists.
 # 16 kHz, PCM16 and +/-5 dB min-window SIR are fixed in code/lists.
 mixing:
   # min: truncate both sources to the shorter length.
   # max: keep both full sources and zero-pad the shorter source at the end.
-  # Each version controls the peak over its own output window.
+  # Each length setting controls the peak over its own output window.
   length: min
   peak_limit: 0.95
   overall_gain:
